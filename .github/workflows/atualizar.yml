@@ -31,7 +31,8 @@ jobs:
       - name: Montar site
         run: |
           mkdir _site
-          rsync -a --exclude .git --exclude .github --exclude tools --exclude dist --exclude README.md ./ _site/
+          # "/" = só na raiz (shaders têm README.md próprios que o pack precisa)
+          rsync -a --exclude /.git --exclude /.github --exclude /tools --exclude /dist --exclude /README.md ./ _site/
           touch _site/.nojekyll
           # instância pronta: Prism/Freesm -> Adicionar instância -> Importar -> colar o link
           python3 tools/pack.py export-prism _site/Cobbleverse-Prism.zip
