@@ -98,7 +98,7 @@ def write_metafile(name, filename, side, url, sha512, sha1=None,
                   f"version = {toml_str(version_id)}"]
     MODS.mkdir(exist_ok=True)
     path = MODS / f"{slugify(name)}.pw.toml"
-    path.write_text("\n".join(lines) + "\n", "utf-8")
+    path.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
     return path
 
 
@@ -149,12 +149,12 @@ def refresh():
             lines.append("metafile = true")
         lines.append("")
     idx = "\n".join(lines)
-    (ROOT / "index.toml").write_text(idx, "utf-8")
+    (ROOT / "index.toml").write_text(idx, "utf-8", newline="\n")
     pack_txt = (ROOT / "pack.toml").read_text("utf-8")
     pack_txt = re.sub(r'(\[index\][^\[]*?hash = )"[^"]*"',
                       lambda m: m.group(1) + toml_str(sha(idx.encode(), "sha256")),
                       pack_txt, flags=re.S)
-    (ROOT / "pack.toml").write_text(pack_txt, "utf-8")
+    (ROOT / "pack.toml").write_text(pack_txt, "utf-8", newline="\n")
     print(f"index.toml atualizado ({len(entries)} arquivos).")
 
 
@@ -249,7 +249,7 @@ def cmd_import(src):
                     client_only.append(rel)
     CLIENT_ONLY_LIST.write_text(
         "# arquivos que vão só para o cliente (não sobem para o servidor)\n"
-        + "\n".join(sorted(client_only)) + "\n", "utf-8")
+        + "\n".join(sorted(client_only)) + "\n", "utf-8", newline="\n")
 
     pack = (ROOT / "pack.toml")
     deps = idx["dependencies"]
@@ -262,7 +262,7 @@ def cmd_import(src):
         'pack-format = "packwiz:1.1.0"\n\n'
         '[index]\nfile = "index.toml"\nhash-format = "sha256"\nhash = ""\n\n'
         f'[versions]\nfabric = {toml_str(deps["fabric-loader"])}\n'
-        f'minecraft = {toml_str(deps["minecraft"])}\n', "utf-8")
+        f'minecraft = {toml_str(deps["minecraft"])}\n', "utf-8", newline="\n")
     print(f"Importado {idx['name']} {idx['versionId']}: {len(idx['files'])} arquivos.")
     if extras_keep:
         print("Mods extras mantidos:", ", ".join(sorted(extras_keep)))
