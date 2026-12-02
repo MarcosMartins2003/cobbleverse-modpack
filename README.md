@@ -53,5 +53,8 @@ Pirata: o Prism exige uma conta Microsoft para liberar contas offline. Use um fo
 Baixe o `.mrpack` mais recente em **Releases** e importe (File → Add instance → From file).
 A cada atualização é preciso importar de novo: o Modrinth App não se atualiza sozinho a partir de um link.
 
-### CurseForge App
-Não lê packs do Modrinth. Migre para o Prism ou para o Modrinth App.
+### CurseForge App (conta original)
+1. Baixe: https://github.com/MarcosMartins2003/cobbleverse-modpack/releases/latest/download/Cobbleverse-Servidor-CurseForge.zip (~1 GB)
+2. CurseForge → Minecraft → **Create Custom Profile** → link **"import"** → escolha o zip.
+3. A cada atualização do servidor: apague o perfil antigo (ou importe por cima) e repita.
+   O CurseForge não atualiza sozinho a partir de um link: quem quer atualização automática usa o Prism.
