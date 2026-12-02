@@ -92,10 +92,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/pack.py export-mrpack dist/Cobbleverse-Servidor.mrpack
+      - run: python tools/pack.py export-curseforge dist/Cobbleverse-Servidor-CurseForge.zip
       - name: Publicar release
         env:
           GH_TOKEN: ${{ github.token }}
+          NOTAS: ${{ github.event.head_commit.message || 'Atualização manual' }}
         run: |
           TAG="build-$(date -u +%Y%m%d-%H%M)-${GITHUB_SHA::7}"
-          gh release create "$TAG" dist/Cobbleverse-Servidor.mrpack \
-            --title "Modpack $TAG" --notes "${{ github.event.head_commit.message }}" --latest
+          gh release create "$TAG" dist/Cobbleverse-Servidor.mrpack dist/Cobbleverse-Servidor-CurseForge.zip \
+            --title "Modpack $TAG" --notes "$NOTAS" --latest
+          # mantém só os 3 builds mais recentes (o release "assets" nunca é apagado)
+          gh release list --limit 100 --json tagName -q '.[].tagName' | grep '^build-' | sort -r | tail -n +4 |
+            while read -r t; do gh release delete "$t" --yes --cleanup-tag; done

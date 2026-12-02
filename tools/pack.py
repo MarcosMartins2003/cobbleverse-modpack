@@ -8,6 +8,7 @@ Uso (rode na raiz do repositório):
   python tools/pack.py list
   python tools/pack.py refresh            # recalcula index.toml / pack.toml
   python tools/pack.py export-mrpack <saida.mrpack>
+  python tools/pack.py export-curseforge <saida.zip>   # perfil p/ CurseForge App
   python tools/pack.py install-server <pasta>   # usado pelo GitHub Actions
   python tools/pack.py upload-big         # envia arquivos >90 MB ao Release "assets"
 """
@@ -29,7 +30,7 @@ MODS = ROOT / "mods"
 UA = {"User-Agent": "cobbleverse-pack-tool/1.0"}
 API = "https://api.modrinth.com/v2"
 # Pastas/arquivos da raiz que NÃO fazem parte do modpack
-IGNORE_TOP = {".git", ".github", "tools", "dist", "README.md", "pack.toml",
+IGNORE_TOP = {".git", ".cache", ".github", "tools", "dist", "README.md", "pack.toml",
               "index.toml", ".gitignore", ".gitattributes", "client-only.txt",
               "bigfiles", "a"}
 CLIENT_ONLY_LIST = ROOT / "client-only.txt"
@@ -42,6 +43,20 @@ CONFIG = json.loads((ROOT / "tools" / "config.json").read_text("utf-8"))
 
 
 # ---------------------------------------------------------------- utilidades
+CACHE = ROOT / ".cache"
+
+
+def download(url):
+    """Baixa um arquivo usando cache local em .cache/ (evita baixar 2x no Actions)."""
+    CACHE.mkdir(exist_ok=True)
+    c = CACHE / sha(url.encode(), "sha1")
+    if c.exists():
+        return c.read_bytes()
+    data = http(url, raw=True)
+    c.write_bytes(data)
+    return data
+
+
 def http(url, raw=False):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=120) as r:
@@ -349,7 +364,7 @@ def cmd_export(out):
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         for rel, data, d in pack_files():
             if d:
-                raw = http(d["download"]["url"], raw=True)
+                raw = download(d["download"]["url"])
                 env = {"both": ("required", "required"), "client": ("required", "unsupported"),
                        "server": ("unsupported", "required")}[d.get("side", "both")]
                 files.append({"path": rel, "hashes": {"sha1": sha(raw, "sha1"),
@@ -368,6 +383,31 @@ def cmd_export(out):
     print("Gerado", out)
 
 
+def cmd_export_curseforge(out):
+    """Perfil para o CurseForge App: todos os arquivos do cliente vão dentro do zip
+    (overrides), porque muitos mods do pack só existem no Modrinth."""
+    pk = load_pack()
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        for rel, data, d in pack_files():
+            if d:
+                if d.get("side") == "server":
+                    continue
+                raw = download(d["download"]["url"])
+                if sha(raw, "sha512") != d["download"]["hash"]:
+                    sys.exit(f"Hash inválido: {d['filename']}")
+                z.writestr("overrides/" + rel, raw, compress_type=zipfile.ZIP_STORED)
+            else:
+                z.writestr("overrides/" + rel, data)
+        z.writestr("manifest.json", json.dumps({
+            "minecraft": {"version": pk["versions"]["minecraft"],
+                          "modLoaders": [{"id": "fabric-" + pk["versions"]["fabric"],
+                                          "primary": True}]},
+            "manifestType": "minecraftModpack", "manifestVersion": 1,
+            "name": pk["name"], "version": pk["version"], "author": pk.get("author", ""),
+            "files": [], "overrides": "overrides"}, indent=2))
+    print("Gerado", out)
+
+
 def cmd_install_server(dest):
     dest = Path(dest)
     client_only = client_only_files()
@@ -379,7 +419,7 @@ def cmd_install_server(dest):
         if d:
             if d.get("side") == "client":
                 continue
-            raw = http(d["download"]["url"], raw=True)
+            raw = download(d["download"]["url"])
             if sha(raw, "sha512") != d["download"]["hash"]:
                 sys.exit(f"Hash inválido: {d['filename']}")
             out.write_bytes(raw)
@@ -399,7 +439,8 @@ def main():
      "list": cmd_list, "refresh": refresh,
      "export-mrpack": lambda: cmd_export(args[0]),
      "install-server": lambda: cmd_install_server(args[0]),
-     "upload-big": cmd_upload_big}.get(cmd, lambda: sys.exit(__doc__))()
+     "upload-big": cmd_upload_big,
+     "export-curseforge": lambda: cmd_export_curseforge(args[0])}.get(cmd, lambda: sys.exit(__doc__))()
 
 
 if __name__ == "__main__":
