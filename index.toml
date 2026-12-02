@@ -1615,7 +1615,7 @@ metafile = true
 
 [[files]]
 file = "mods/athena-fabric-1-21-1-4-0-6.pw.toml"
-hash = "d6156c8c5d7bb652ea6390293088c35ce887faea53c06ccd31ab98038a342d45"
+hash = "94ee0633d3318d1873683e6930f7750e95573a756d7ad4018ebcd8de574dbae7"
 metafile = true
 
 [[files]]
@@ -1924,7 +1924,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-1-3-16-fabric-mc1-21.pw.toml"
-hash = "f5225f235e7bfc200f916671c608da0e9fa95048dda13086348243c5e570db1c"
+hash = "6e80cd7777cb2d21d65b55ea9a7144cf019a55947ab54b7c6e833f67a61b887c"
 metafile = true
 
 [[files]]

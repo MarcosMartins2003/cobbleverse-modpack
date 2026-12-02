@@ -27,7 +27,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Montar site
         run: |
           mkdir _site
@@ -36,19 +36,19 @@ jobs:
           touch _site/.nojekyll
           # instância pronta: Prism/Freesm -> Adicionar instância -> Importar -> colar o link
           python3 tools/pack.py export-prism _site/Cobbleverse-Prism.zip
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # 1b) Testa a instalação como um jogador faria (packwiz-installer, lado cliente)
   testar-cliente:
     needs: pages
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -66,11 +66,11 @@ jobs:
     env:
       FABRIC_LOADER: "0.20.1"   # mesma versão configurada no painel da Enxadahost
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -102,7 +102,7 @@ jobs:
             echo "::error::Servidor de teste NÃO abriu. Nada foi enviado para a Enxadahost. Veja o log acima."
             exit 1
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: log-servidor-teste
@@ -116,8 +116,8 @@ jobs:
     needs: testar-servidor
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Baixar arquivos do lado servidor
@@ -159,8 +159,8 @@ jobs:
   mrpack:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python tools/pack.py export-mrpack dist/Cobbleverse-Servidor.mrpack

@@ -132,7 +132,23 @@ def client_only_files():
 
 
 # ---------------------------------------------------------------- refresh
+def apply_side_overrides():
+    """Força o 'side' de mods listados em tools/config.json -> forcar_side.
+    Ex.: o Cobbleverse marca athena/fusion como só-cliente, mas CobbleFurnies e
+    Rechiseled precisam delas no servidor."""
+    rules = CONFIG.get("forcar_side", {})
+    for d in read_metafiles():
+        for prefix, side in rules.items():
+            if d["filename"].lower().startswith(prefix.lower()) and d.get("side") != side:
+                p = d["_path"]
+                txt = re.sub(r'^side = "[^"]*"', f'side = "{side}"',
+                             p.read_text("utf-8"), count=1, flags=re.M)
+                p.write_text(txt, "utf-8", newline="\n")
+                print(f"  side de {d['filename']} -> {side} (forcar_side)")
+
+
 def refresh():
+    apply_side_overrides()
     entries = []
     for p in sorted(ROOT.rglob("*")):
         if not p.is_file():
