@@ -1,0 +1,2365 @@
+[
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0001_bulbasaur/bulbasaur_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0001_bulbasaur/bulbasaur_bulbasaur_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0001_bulbasaur/bulbasaur_shiny_bulbasaur_male_natal_s.png",
+  "id": "bulbasaur",
+  "concept": "Árvore de Natal",
+  "base": "bulbasaur",
+  "dex": "0001_bulbasaur",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0001_bulbasaur/bulbasaur_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0001_bulbasaur/bulbasaur_bulbasaur_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0001_bulbasaur/bulbasaur_shiny_bulbasaur_female_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0002_ivysaur/ivysaur_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0002_ivysaur/ivysaur_ivysaur_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0002_ivysaur/ivysaur_shiny_ivysaur_male_natal_s.png",
+  "id": "ivysaur",
+  "concept": "Poinsétia",
+  "base": "ivysaur",
+  "dex": "0002_ivysaur",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0002_ivysaur/ivysaur_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0002_ivysaur/ivysaur_ivysaur_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0002_ivysaur/ivysaur_shiny_ivysaur_female_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0003_venusaur/venusaur_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_venusaur_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_shiny_venusaur_male_natal_s.png",
+  "id": "venusaur",
+  "concept": "Pinheiro Iluminado",
+  "base": "venusaur",
+  "dex": "0003_venusaur",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0003_venusaur/venusaur_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_venusaur_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_shiny_venusaur_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0003_venusaur/venusaurmega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_mega_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0003_venusaur/venusaur_gmax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_gmax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0003_venusaur/venusaur_gmax_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 9,
+  "head_bone": "head_rotation",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0004_charmander/charmander_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0004_charmander/charmander_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0004_charmander/charmander_shiny_natal_s.png",
+  "id": "charmander",
+  "concept": "Velinha de Natal",
+  "base": "charmander",
+  "dex": "0004_charmander",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0005_charmeleon/charmeleon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0005_charmeleon/charmeleon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0005_charmeleon/charmeleon_shiny_natal_s.png",
+  "id": "charmeleon",
+  "concept": "Tronco de Natal",
+  "base": "charmeleon",
+  "dex": "0005_charmeleon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0006_charizard/charizard_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0006_charizard/charizard_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0006_charizard/charizard_shiny_natal_s.png",
+  "id": "charizard",
+  "concept": "Rei do Natal",
+  "base": "charizard",
+  "dex": "0006_charizard",
+  "forms": [
+   {
+    "aspects": [
+     "mega_y"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0006_charizard/charizard_mega_y_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0006_charizard/charizard_mega_y_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0006_charizard/charizard_mega_y_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega_x"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0006_charizard/charizard_mega_x_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0006_charizard/megacharizardx_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0006_charizard/megacharizardx_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0006_charizard/charizard_gigantamax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0006_charizard/charizard_gigantamax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0006_charizard/charizard_gigantamax_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 9,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_male_natal_s.png",
+  "id": "pikachu",
+  "concept": "Natal Clássico",
+  "base": "pikachu",
+  "dex": "0025_pikachu",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-rage_candy_bar"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_cap_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_cap_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_cap_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-shears"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_fluff_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_fluff_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_fluff_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-leather_helmet"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_detective_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_detective_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_detective_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-paper"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_male_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_male_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_male_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-rage_candy_bar",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_cap_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_cap_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_cap_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-shears",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_fluff_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_fluff_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_fluff_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-leather_helmet",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_detective_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_detective_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_detective_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-paper",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_female_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_female_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_female_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-compass"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_captain_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_captain_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_captain_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-compass",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_captain_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_captain_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_captain_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-rage_candy_bar"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_cap_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_cap_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_cap_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-shears"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_fluff_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_fluff_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_fluff_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-leather_helmet"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_detective_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_detective_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_detective_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-rage_candy_bar",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_cap_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_cap_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_cap_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-shears",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_fluff_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_fluff_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_fluff_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-leather_helmet",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_detective_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_detective_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_detective_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-compass"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_captain_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_captain_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_captain_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-compass",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_alola_bias_captain_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_alola_bias_captain_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_shiny_pikachu_alola_bias_captain_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_gigantamax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_gigantamax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_gigantamax_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosplay"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_cosplay_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_cosplay_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_pikachu_cosplay_natal_s.png"
+   },
+   {
+    "aspects": [
+     "belle"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_belle_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_belle_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_belle_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "libre"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_libre_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_libre_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_libre_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "phd"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_phd_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_phd_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_phd_alola_bias_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "pop_star"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_popstar_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_popstar_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_popstar_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "rock_star"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0025_pikachu/pikachu_rockstar_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_rockstar_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0025_pikachu/pikachu_cosplay_rockstar_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 94,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_male_natal_s.png",
+  "id": "raichu",
+  "concept": "Cocheiro do Trenó",
+  "base": "raichu",
+  "dex": "0026_raichu",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-rage_candy_bar"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_cap_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_cap_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_cap_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-compass"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_captain_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_captain_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_captain_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-shears"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_fluff_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_fluff_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_fluff_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-leather_helmet"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_detective_male_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_detective_male_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_detective_male_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-rage_candy_bar",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_cap_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_cap_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_cap_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-compass",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_captain_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_captain_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_captain_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-shears",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_fluff_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_fluff_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_fluff_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-leather_helmet",
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_detective_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_raichu_detective_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_shiny_raichu_detective_female_natal_s.png"
+   },
+   {
+    "aspects": [
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_alolan_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_raichu_alolan_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-rage_candy_bar",
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_alolan_cap_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_raichu_alolan_cap_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-compass",
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_alolan_captain_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_raichu_alolan_captain_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-shears",
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_alolan_fluff_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_raichu_alolan_fluff_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-leather_helmet",
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_alolan_detective_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_raichu_alolan_detective_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_alolan_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega_x"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_mega_x_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_mega_x_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_mega_x_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega_y"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0026_raichu/raichu_mega_y_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_mega_y_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0026_raichu/raichu_mega_y_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 51,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0035_clefairy/clefairy_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0035_clefairy/clefairy_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0035_clefairy/clefairy_shiny_natal_s.png",
+  "id": "clefairy",
+  "concept": "Marshmallow Quente",
+  "base": "clefairy",
+  "dex": "0035_clefairy",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0036_clefable/clefable_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0036_clefable/clefable_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0036_clefable/clefable_shiny_natal_s.png",
+  "id": "clefable",
+  "concept": "Fada Açucarada",
+  "base": "clefable",
+  "dex": "0036_clefable",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0036_clefable/clefable_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0036_clefable/clefable_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0036_clefable/clefable_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0037_vulpix/vulpix_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0037_vulpix/vulpix_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0037_vulpix/vulpix_shiny_natal_s.png",
+  "id": "vulpix",
+  "concept": "Raposa Ártica",
+  "base": "vulpix",
+  "dex": "0037_vulpix",
+  "forms": [
+   {
+    "aspects": [
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0037_vulpix/vulpix_alolan_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0037_vulpix/vulpix_alolan_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0037_vulpix/vulpix_alolan_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 6,
+  "head_bone": "head_rotation",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0038_ninetales/ninetales_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0038_ninetales/ninetales_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0038_ninetales/ninetales_shiny_natal_s.png",
+  "id": "ninetales",
+  "concept": "Espírito do Natal",
+  "base": "ninetales",
+  "dex": "0038_ninetales",
+  "forms": [
+   {
+    "aspects": [
+     "alolan"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0038_ninetales/ninetales_alolan_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0038_ninetales/ninetales_alolan_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0038_ninetales/ninetales_alolan_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 6,
+  "head_bone": "head_rotation",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0039_jigglypuff/jigglypuff_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0039_jigglypuff/jigglypuff_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0039_jigglypuff/jigglypuff_shiny_natal_s.png",
+  "id": "jigglypuff",
+  "concept": "Ornamento de Cristal",
+  "base": "jigglypuff",
+  "dex": "0039_jigglypuff",
+  "forms": [],
+  "n_vars": 4,
+  "head_bone": "head_scale",
+  "body_bone": "foot_right"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0040_wigglytuff/wigglytuff_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0040_wigglytuff/wigglytuff_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0040_wigglytuff/wigglytuff_shiny_natal_s.png",
+  "id": "wigglytuff",
+  "concept": "Noite de Natal",
+  "base": "wigglytuff",
+  "dex": "0040_wigglytuff",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso1_scale",
+  "body_bone": "torso1_scale"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0054_psyduck/psyduck_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0054_psyduck/psyduck_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0054_psyduck/psyduck_shiny_natal_s.png",
+  "id": "psyduck",
+  "concept": "Pudim de Natal",
+  "base": "psyduck",
+  "dex": "0054_psyduck",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0055_golduck/golduck_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0055_golduck/golduck_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0055_golduck/golduck_shiny_natal_s.png",
+  "id": "golduck",
+  "concept": "Mágico do Natal",
+  "base": "golduck",
+  "dex": "0055_golduck",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0058_growlithe/growlithe_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0058_growlithe/growlithe_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0058_growlithe/growlithe_shiny_natal_s.png",
+  "id": "growlithe",
+  "concept": "Biscoito de Canela",
+  "base": "growlithe",
+  "dex": "0058_growlithe",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "upper_torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0059_arcanine/arcanine_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0059_arcanine/arcanine_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0059_arcanine/arcanine_shiny_natal_s.png",
+  "id": "arcanine",
+  "concept": "Rena de Natal",
+  "base": "arcanine",
+  "dex": "0059_arcanine",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "upper_torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0092_gastly/gastly_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0092_gastly/gastly_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0092_gastly/gastly_shiny_natal_s.png",
+  "id": "gastly",
+  "concept": "Fumaça da Chaminé",
+  "base": "gastly",
+  "dex": "0092_gastly",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0093_haunter/haunter_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0093_haunter/haunter_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0093_haunter/haunter_shiny_natal_s.png",
+  "id": "haunter",
+  "concept": "Fantasma de Marley",
+  "base": "haunter",
+  "dex": "0093_haunter",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0094_gengar/gengar_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0094_gengar/gengar_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0094_gengar/gengar_shiny_natal_s.png",
+  "id": "gengar",
+  "concept": "Biscoito de Gengibre",
+  "base": "gengar",
+  "dex": "0094_gengar",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0094_gengar/gengar_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0094_gengar/gengar_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0094_gengar/gengar_mega_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0094_gengar/gengar_gmax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0094_gengar/gengar_gmax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0094_gengar/gengar_gmax_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 9,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0100_voltorb/voltorb_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0100_voltorb/voltorb_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0100_voltorb/voltorb_shiny_natal_s.png",
+  "id": "voltorb",
+  "concept": "Bola de Natal",
+  "base": "voltorb",
+  "dex": "0100_voltorb",
+  "forms": [
+   {
+    "aspects": [
+     "hisuian"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0100_voltorb/voltorb_hisuian_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0100_voltorb/voltorb_hisuian_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0100_voltorb/voltorb_hisuian_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 6,
+  "head_bone": "body",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0101_electrode/electrode_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0101_electrode/electrode_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0101_electrode/electrode_shiny_natal_s.png",
+  "id": "electrode",
+  "concept": "Enfeite Dourado",
+  "base": "electrode",
+  "dex": "0101_electrode",
+  "forms": [
+   {
+    "aspects": [
+     "hisuian"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0101_electrode/electrode_hisuian_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0101_electrode/electrode_hisuian_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0101_electrode/electrode_hisuian_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 10,
+  "head_bone": "body",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0120_staryu/staryu_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0120_staryu/staryu_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0120_staryu/staryu_shiny_natal_s.png",
+  "id": "staryu",
+  "concept": "Estrela Cadente",
+  "base": "staryu",
+  "dex": "0120_staryu",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0121_starmie/starmie_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0121_starmie/starmie_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0121_starmie/starmie_shiny_natal_s.png",
+  "id": "starmie",
+  "concept": "Estrela da Árvore",
+  "base": "starmie",
+  "dex": "0121_starmie",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0121_starmie/starmie_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0121_starmie/starmie_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0121_starmie/starmie_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "body_back",
+  "body_bone": "body_back"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0129_magikarp/magikarp_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0129_magikarp/magikarp_magikarp_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0129_magikarp/magikarp_shiny_natal_s.png",
+  "id": "magikarp",
+  "concept": "Carpa Dourada de Ano-Novo",
+  "base": "magikarp",
+  "dex": "0129_magikarp",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0129_magikarp/magikarp_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0129_magikarp/magikarp_magikarp_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0129_magikarp/magikarp_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 66,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0130_gyarados/gyarados_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0130_gyarados/gyarados_gyarados_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0130_gyarados/gyarados_shiny_natal_s.png",
+  "id": "gyarados",
+  "concept": "Lago Congelado",
+  "base": "gyarados",
+  "dex": "0130_gyarados",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0130_gyarados/gyarados_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0130_gyarados/gyarados_gyarados_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0130_gyarados/gyarados_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0130_gyarados/gyarados_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0130_gyarados/gyarados_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0130_gyarados/gyarados_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 132,
+  "head_bone": "head",
+  "body_bone": "neck5"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0131_lapras/lapras_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0131_lapras/lapras_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0131_lapras/lapras_shiny_natal_s.png",
+  "id": "lapras",
+  "concept": "Tempestade de Neve",
+  "base": "lapras",
+  "dex": "0131_lapras",
+  "forms": [
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0131_lapras/lapras_gmax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0131_lapras/lapras_gmax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0131_lapras/lapras_gmax_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0132_ditto/ditto_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0132_ditto/ditto_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0132_ditto/ditto_shiny_natal_s.png",
+  "id": "ditto",
+  "concept": "Presente Surpresa",
+  "base": "ditto",
+  "dex": "0132_ditto",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso2"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0133_eevee/eevee_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0133_eevee/eevee_eevee_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0133_eevee/eevee_shiny_natal_s.png",
+  "id": "eevee",
+  "concept": "Duende Natalino",
+  "base": "eevee",
+  "dex": "0133_eevee",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0133_eevee/eevee_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0133_eevee/eevee_eevee_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0133_eevee/eevee_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0133_eevee/eevee_gigantamax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0133_eevee/eevee_gigantamax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0133_eevee/eevee_gigantamax_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 6,
+  "head_bone": "head_angle",
+  "body_bone": "neckfur"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0134_vaporeon/vaporeon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0134_vaporeon/vaporeon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0134_vaporeon/vaporeon_shiny_natal_s.png",
+  "id": "vaporeon",
+  "concept": "Floco de Neve",
+  "base": "vaporeon",
+  "dex": "0134_vaporeon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0135_jolteon/jolteon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0135_jolteon/jolteon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0135_jolteon/jolteon_shiny_natal_s.png",
+  "id": "jolteon",
+  "concept": "Luzinhas de Natal",
+  "base": "jolteon",
+  "dex": "0135_jolteon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0136_flareon/flareon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0136_flareon/flareon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0136_flareon/flareon_shiny_natal_s.png",
+  "id": "flareon",
+  "concept": "Lareira Acesa",
+  "base": "flareon",
+  "dex": "0136_flareon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0143_snorlax/snorlax_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0143_snorlax/snorlax_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0143_snorlax/snorlax_shiny_natal_s.png",
+  "id": "snorlax",
+  "concept": "Boneco de Neve",
+  "base": "snorlax",
+  "dex": "0143_snorlax",
+  "forms": [
+   {
+    "aspects": [
+     "gmax"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0143_snorlax/snorlax_gigantamax_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0143_snorlax/snorlax_gigantamax_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0143_snorlax/snorlax_gigantamax_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "belly"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0147_dratini/dratini_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0147_dratini/dratini_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0147_dratini/dratini_shiny_natal_s.png",
+  "id": "dratini",
+  "concept": "Fita de Presente",
+  "base": "dratini",
+  "dex": "0147_dratini",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head2",
+  "body_bone": "segment2"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0148_dragonair/dragonair_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0148_dragonair/dragonair_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0148_dragonair/dragonair_shiny_natal_s.png",
+  "id": "dragonair",
+  "concept": "Bengala Doce",
+  "base": "dragonair",
+  "dex": "0148_dragonair",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_rotation",
+  "body_bone": "segment2"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0149_dragonite/dragonite_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0149_dragonite/dragonite_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0149_dragonite/dragonite_shiny_natal_s.png",
+  "id": "dragonite",
+  "concept": "Dragão de Natal",
+  "base": "dragonite",
+  "dex": "0149_dragonite",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0149_dragonite/dragonite_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0149_dragonite/dragonite_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0149_dragonite/dragonite_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 8,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0161_sentret/sentret_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0161_sentret/sentret_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0161_sentret/sentret_shiny_natal_s.png",
+  "id": "sentret",
+  "concept": "Biscoito de Açúcar",
+  "base": "sentret",
+  "dex": "0161_sentret",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0162_furret/furret_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0162_furret/furret_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0162_furret/furret_shiny_natal_s.png",
+  "id": "furret",
+  "concept": "Meia Natalina",
+  "base": "furret",
+  "dex": "0162_furret",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_natal_s.png",
+  "id": "pichu",
+  "concept": "Ajudante do Papai Noel",
+  "base": "pichu",
+  "dex": "0172_pichu",
+  "forms": [
+   {
+    "aspects": [
+     "cosmetic_item-rage_candy_bar"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_cap_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_cap_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_cap_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-compass"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_captain_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_captain_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_captain_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-shears"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_fluff_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_fluff_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_fluff_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-leather_helmet"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_detective_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_detective_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_detective_natal_s.png"
+   },
+   {
+    "aspects": [
+     "cosmetic_item-music"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_ukulele_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_ukulele_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_ukulele_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_alola_bias_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_alola_bias_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_alola_bias_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-rage_candy_bar"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_alola_bias_cap_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_alola_bias_cap_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_alola_bias_cap_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-compass"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_alola_bias_captain_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_alola_bias_captain_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_alola_bias_captain_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-shears"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_alola_bias_fluff_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_alola_bias_fluff_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_alola_bias_fluff_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-leather_helmet"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_alola_bias_detective_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_alola_bias_detective_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_alola_bias_detective_natal_s.png"
+   },
+   {
+    "aspects": [
+     "region-bias-alola",
+     "cosmetic_item-music"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0172_pichu/pichu_alola_bias_ukulele_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_pichu_alola_bias_ukulele_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0172_pichu/pichu_shiny_pichu_alola_bias_ukulele_natal_s.png"
+   }
+  ],
+  "n_vars": 34,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0173_cleffa/cleffa_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0173_cleffa/cleffa_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0173_cleffa/cleffa_shiny_natal_s.png",
+  "id": "cleffa",
+  "concept": "Estrelinha do Presépio",
+  "base": "cleffa",
+  "dex": "0173_cleffa",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0174_igglybuff/igglybuff_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0174_igglybuff/igglybuff_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0174_igglybuff/igglybuff_shiny_natal_s.png",
+  "id": "igglybuff",
+  "concept": "Algodão-Doce",
+  "base": "igglybuff",
+  "dex": "0174_igglybuff",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0175_togepi/togepi_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0175_togepi/togepi_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0175_togepi/togepi_shiny_natal_s.png",
+  "id": "togepi",
+  "concept": "Bolo de Natal",
+  "base": "togepi",
+  "dex": "0175_togepi",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0176_togetic/togetic_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0176_togetic/togetic_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0176_togetic/togetic_shiny_natal_s.png",
+  "id": "togetic",
+  "concept": "Pombinha da Paz",
+  "base": "togetic",
+  "dex": "0176_togetic",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0179_mareep/mareep_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0179_mareep/mareep_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0179_mareep/mareep_shiny_natal_s.png",
+  "id": "mareep",
+  "concept": "Ovelhinha do Presépio",
+  "base": "mareep",
+  "dex": "0179_mareep",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_rotation",
+  "body_bone": "wool"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0180_flaaffy/flaaffy_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0180_flaaffy/flaaffy_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0180_flaaffy/flaaffy_shiny_natal_s.png",
+  "id": "flaaffy",
+  "concept": "Suéter Natalino",
+  "base": "flaaffy",
+  "dex": "0180_flaaffy",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_rotation",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0181_ampharos/ampharos_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0181_ampharos/ampharos_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0181_ampharos/ampharos_shiny_natal_s.png",
+  "id": "ampharos",
+  "concept": "Pisca-Pisca",
+  "base": "ampharos",
+  "dex": "0181_ampharos",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0181_ampharos/ampharos_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0181_ampharos/ampharos_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0181_ampharos/ampharos_shiny_mega_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0185_sudowoodo/sudowoodo_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0185_sudowoodo/sudowoodo_sudowoodo_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0185_sudowoodo/sudowoodo_shiny_natal_s.png",
+  "id": "sudowoodo",
+  "concept": "Rocambole Natalino",
+  "base": "sudowoodo",
+  "dex": "0185_sudowoodo",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0185_sudowoodo/sudowoodo_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0185_sudowoodo/sudowoodo_sudowoodo_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0185_sudowoodo/sudowoodo_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head_angle",
+  "body_bone": "torso2"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0196_espeon/espeon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0196_espeon/espeon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0196_espeon/espeon_shiny_natal_s.png",
+  "id": "espeon",
+  "concept": "Estrela-Guia",
+  "base": "espeon",
+  "dex": "0196_espeon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0197_umbreon/umbreon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0197_umbreon/umbreon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0197_umbreon/umbreon_shiny_natal_s.png",
+  "id": "umbreon",
+  "concept": "Aurora Boreal",
+  "base": "umbreon",
+  "dex": "0197_umbreon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0216_teddiursa/teddiursa_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0216_teddiursa/teddiursa_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0216_teddiursa/teddiursa_shiny_natal_s.png",
+  "id": "teddiursa",
+  "concept": "Chocolatier",
+  "base": "teddiursa",
+  "dex": "0216_teddiursa",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "waist"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0217_ursaring/ursaring_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0217_ursaring/ursaring_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0217_ursaring/ursaring_shiny_natal_s.png",
+  "id": "ursaring",
+  "concept": "Urso de Pelúcia",
+  "base": "ursaring",
+  "dex": "0217_ursaring",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0225_delibird/delibird_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0225_delibird/delibird_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0225_delibird/delibird_shiny_natal_s.png",
+  "id": "delibird",
+  "concept": "Papai Noel",
+  "base": "delibird",
+  "dex": "0225_delibird",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0246_larvitar/larvitar_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0246_larvitar/larvitar_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0246_larvitar/larvitar_shiny_natal_s.png",
+  "id": "larvitar",
+  "concept": "Carvão do Menino Levado",
+  "base": "larvitar",
+  "dex": "0246_larvitar",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "lower_body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0247_pupitar/pupitar_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0247_pupitar/pupitar_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0247_pupitar/pupitar_shiny_natal_s.png",
+  "id": "pupitar",
+  "concept": "Embrulho Prateado",
+  "base": "pupitar",
+  "dex": "0247_pupitar",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "body",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0248_tyranitar/tyranitar_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0248_tyranitar/tyranitar_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0248_tyranitar/tyranitar_shiny_natal_s.png",
+  "id": "tyranitar",
+  "concept": "Glaciar Ancestral",
+  "base": "tyranitar",
+  "dex": "0248_tyranitar",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0248_tyranitar/tyranitar_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0248_tyranitar/tyranitar_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0248_tyranitar/tyranitar_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head_rotation",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0261_poochyena/poochyena_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0261_poochyena/poochyena_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0261_poochyena/poochyena_shiny_natal_s.png",
+  "id": "poochyena",
+  "concept": "Filhote de Presente",
+  "base": "poochyena",
+  "dex": "0261_poochyena",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "waist"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0262_mightyena/mightyena_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0262_mightyena/mightyena_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0262_mightyena/mightyena_shiny_natal_s.png",
+  "id": "mightyena",
+  "concept": "Lobisomem da Neve",
+  "base": "mightyena",
+  "dex": "0262_mightyena",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0280_ralts/ralts_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0280_ralts/ralts_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0280_ralts/ralts_shiny_natal_s.png",
+  "id": "ralts",
+  "concept": "Coralzinho Natalino",
+  "base": "ralts",
+  "dex": "0280_ralts",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0281_kirlia/kirlia_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0281_kirlia/kirlia_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0281_kirlia/kirlia_shiny_natal_s.png",
+  "id": "kirlia",
+  "concept": "Bailarina Quebra-Nozes",
+  "base": "kirlia",
+  "dex": "0281_kirlia",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0282_gardevoir/gardevoir_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0282_gardevoir/gardevoir_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0282_gardevoir/gardevoir_shiny_natal_s.png",
+  "id": "gardevoir",
+  "concept": "Anjo de Natal",
+  "base": "gardevoir",
+  "dex": "0282_gardevoir",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0282_gardevoir/gardevoirmega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0282_gardevoir/gardevoir_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0282_gardevoir/gardevoir_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0333_swablu/swablu_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0333_swablu/swablu_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0333_swablu/swablu_shiny_natal_s.png",
+  "id": "swablu",
+  "concept": "Algodão de Neve",
+  "base": "swablu",
+  "dex": "0333_swablu",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0334_altaria/altaria_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0334_altaria/altaria_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0334_altaria/altaria_shiny_natal_s.png",
+  "id": "altaria",
+  "concept": "Espírito da Nevasca",
+  "base": "altaria",
+  "dex": "0334_altaria",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0334_altaria/altaria_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0334_altaria/altaria_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0334_altaria/altaria_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "body_cloud"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0355_duskull/duskull_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0355_duskull/duskull_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0355_duskull/duskull_shiny_natal_s.png",
+  "id": "duskull",
+  "concept": "Lanterninha",
+  "base": "duskull",
+  "dex": "0355_duskull",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0356_dusclops/dusclops_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0356_dusclops/dusclops_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0356_dusclops/dusclops_shiny_natal_s.png",
+  "id": "dusclops",
+  "concept": "Fantasma do Natal Presente",
+  "base": "dusclops",
+  "dex": "0356_dusclops",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0358_chimecho/chimecho_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0358_chimecho/chimecho_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0358_chimecho/chimecho_shiny_natal_s.png",
+  "id": "chimecho",
+  "concept": "Sino Natalino",
+  "base": "chimecho",
+  "dex": "0358_chimecho",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0358_chimecho/chimecho_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0358_chimecho/chimecho_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0358_chimecho/chimecho_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "head"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0359_absol/absol_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0359_absol/absol_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0359_absol/absol_shiny_natal_s.png",
+  "id": "absol",
+  "concept": "Krampus",
+  "base": "absol",
+  "dex": "0359_absol",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0359_absol/absol_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0359_absol/absol_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0359_absol/absol_mega_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega_z"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0359_absol/absol_mega_z_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0359_absol/absol_mega_z_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0359_absol/absol_mega_z_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 8,
+  "head_bone": "head_angle",
+  "body_bone": "torso2"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0361_snorunt/snorunt_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0361_snorunt/snorunt_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0361_snorunt/snorunt_shiny_natal_s.png",
+  "id": "snorunt",
+  "concept": "Esquimó",
+  "base": "snorunt",
+  "dex": "0361_snorunt",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0362_glalie/glalie_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0362_glalie/glalie_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0362_glalie/glalie_shiny_natal_s.png",
+  "id": "glalie",
+  "concept": "Globo de Neve",
+  "base": "glalie",
+  "dex": "0362_glalie",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0362_glalie/glalie_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0362_glalie/megaglalie_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0362_glalie/megaglalie_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "body",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0363_spheal/spheal_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0363_spheal/spheal_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0363_spheal/spheal_shiny_natal_s.png",
+  "id": "spheal",
+  "concept": "Bala de Hortelã",
+  "base": "spheal",
+  "dex": "0363_spheal",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "body_roll",
+  "body_bone": "body_roll"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0364_sealeo/sealeo_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0364_sealeo/sealeo_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0364_sealeo/sealeo_shiny_natal_s.png",
+  "id": "sealeo",
+  "concept": "Bola de Neve Rolante",
+  "base": "sealeo",
+  "dex": "0364_sealeo",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0365_walrein/walrein_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0365_walrein/walrein_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0365_walrein/walrein_shiny_natal_s.png",
+  "id": "walrein",
+  "concept": "Vovô Inverno",
+  "base": "walrein",
+  "dex": "0365_walrein",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0393_piplup/piplup_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0393_piplup/piplup_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0393_piplup/piplup_shiny_natal_s.png",
+  "id": "piplup",
+  "concept": "Pinguim Polar",
+  "base": "piplup",
+  "dex": "0393_piplup",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0394_prinplup/prinplup_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0394_prinplup/prinplup_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0394_prinplup/prinplup_shiny_natal_s.png",
+  "id": "prinplup",
+  "concept": "Patinador do Gelo",
+  "base": "prinplup",
+  "dex": "0394_prinplup",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0395_empoleon/empoleon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0395_empoleon/empoleon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0395_empoleon/empoleon_shiny_natal_s.png",
+  "id": "empoleon",
+  "concept": "Rei do Inverno",
+  "base": "empoleon",
+  "dex": "0395_empoleon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0399_bidoof/bidoof_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0399_bidoof/bidoof_bidoof_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0399_bidoof/bidoof_shiny_natal_s.png",
+  "id": "bidoof",
+  "concept": "Gengibre Real",
+  "base": "bidoof",
+  "dex": "0399_bidoof",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0399_bidoof/bidoof_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0399_bidoof/bidoof_bidoof_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0399_bidoof/bidoof_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 4,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0400_bibarel/bibarel_male_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0400_bibarel/bibarel_bibarel_male_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0400_bibarel/bibarel_shiny_natal_s.png",
+  "id": "bibarel",
+  "concept": "Lenhador do Natal",
+  "base": "bibarel",
+  "dex": "0400_bibarel",
+  "forms": [
+   {
+    "aspects": [
+     "female"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0400_bibarel/bibarel_female_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0400_bibarel/bibarel_bibarel_female_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0400_bibarel/bibarel_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 4,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0425_drifloon/drifloon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0425_drifloon/drifloon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0425_drifloon/drifloon_shiny_natal_s.png",
+  "id": "drifloon",
+  "concept": "Fantasma do Natal Passado",
+  "base": "drifloon",
+  "dex": "0425_drifloon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_scale",
+  "body_bone": "head_scale"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0426_drifblim/drifblim_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0426_drifblim/drifblim_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0426_drifblim/drifblim_shiny_natal_s.png",
+  "id": "drifblim",
+  "concept": "Balão do Desfile",
+  "base": "drifblim",
+  "dex": "0426_drifblim",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_scale",
+  "body_bone": "waist_scale"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0433_chingling/chingling_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0433_chingling/chingling_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0433_chingling/chingling_shiny_natal_s.png",
+  "id": "chingling",
+  "concept": "Sininho",
+  "base": "chingling",
+  "dex": "0433_chingling",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0438_bonsly/bonsly_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0438_bonsly/bonsly_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0438_bonsly/bonsly_shiny_natal_s.png",
+  "id": "bonsly",
+  "concept": "Mudinha de Pinheiro",
+  "base": "bonsly",
+  "dex": "0438_bonsly",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "torso",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0446_munchlax/munchlax_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0446_munchlax/munchlax_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0446_munchlax/munchlax_shiny_natal_s.png",
+  "id": "munchlax",
+  "concept": "Panetone",
+  "base": "munchlax",
+  "dex": "0446_munchlax",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0447_riolu/riolu_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0447_riolu/riolu_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0447_riolu/riolu_shiny_natal_s.png",
+  "id": "riolu",
+  "concept": "Alpinista Natalino",
+  "base": "riolu",
+  "dex": "0447_riolu",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0448_lucario/lucario_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0448_lucario/lucario_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0448_lucario/lucario_shiny_natal_s.png",
+  "id": "lucario",
+  "concept": "Soldadinho de Chumbo",
+  "base": "lucario",
+  "dex": "0448_lucario",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0448_lucario/lucario_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0448_lucario/lucario_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0448_lucario/lucario_mega_shiny_natal_s.png"
+   },
+   {
+    "aspects": [
+     "mega_z"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0448_lucario/lucario_mega_z_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0448_lucario/lucario_mega_z_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0448_lucario/lucario_mega_z_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 9,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0468_togekiss/togekiss_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0468_togekiss/togekiss_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0468_togekiss/togekiss_shiny_natal_s.png",
+  "id": "togekiss",
+  "concept": "Guardião da Estrela",
+  "base": "togekiss",
+  "dex": "0468_togekiss",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0470_leafeon/leafeon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0470_leafeon/leafeon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0470_leafeon/leafeon_shiny_natal_s.png",
+  "id": "leafeon",
+  "concept": "Visco",
+  "base": "leafeon",
+  "dex": "0470_leafeon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0471_glaceon/glaceon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0471_glaceon/glaceon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0471_glaceon/glaceon_shiny_natal_s.png",
+  "id": "glaceon",
+  "concept": "Cristal de Gelo",
+  "base": "glaceon",
+  "dex": "0471_glaceon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0475_gallade/gallade_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0475_gallade/gallade_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0475_gallade/gallade_shiny_natal_s.png",
+  "id": "gallade",
+  "concept": "Quebra-Nozes",
+  "base": "gallade",
+  "dex": "0475_gallade",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0475_gallade/gallade_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0475_gallade/gallade_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0475_gallade/gallade_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0477_dusknoir/dusknoir_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0477_dusknoir/dusknoir_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0477_dusknoir/dusknoir_shiny_natal_s.png",
+  "id": "dusknoir",
+  "concept": "Fantasma do Natal Futuro",
+  "base": "dusknoir",
+  "dex": "0477_dusknoir",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0478_froslass/froslass_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0478_froslass/froslass_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0478_froslass/froslass_shiny_natal_s.png",
+  "id": "froslass",
+  "concept": "Rainha do Gelo",
+  "base": "froslass",
+  "dex": "0478_froslass",
+  "forms": [
+   {
+    "aspects": [
+     "mega"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0478_froslass/froslass_mega_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0478_froslass/froslass_mega_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0478_froslass/froslass_mega_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0636_larvesta/larvesta_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0636_larvesta/larvesta_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0636_larvesta/larvesta_shiny_natal_s.png",
+  "id": "larvesta",
+  "concept": "Vela de Inverno",
+  "base": "larvesta",
+  "dex": "0636_larvesta",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "upper_head",
+  "body_bone": "neck"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0637_volcarona/volcarona_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0637_volcarona/volcarona_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0637_volcarona/volcarona_shiny_natal_s.png",
+  "id": "volcarona",
+  "concept": "Deus do Solstício",
+  "base": "volcarona",
+  "dex": "0637_volcarona",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0661_fletchling/fletchling_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0661_fletchling/fletchling_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0661_fletchling/fletchling_shiny_natal_s.png",
+  "id": "fletchling",
+  "concept": "Pintarroxo",
+  "base": "fletchling",
+  "dex": "0661_fletchling",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0662_fletchinder/fletchinder_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0662_fletchinder/fletchinder_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0662_fletchinder/fletchinder_shiny_natal_s.png",
+  "id": "fletchinder",
+  "concept": "Cardeal Natalino",
+  "base": "fletchinder",
+  "dex": "0662_fletchinder",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0663_talonflame/talonflame_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0663_talonflame/talonflame_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0663_talonflame/talonflame_shiny_natal_s.png",
+  "id": "talonflame",
+  "concept": "Fênix de Inverno",
+  "base": "talonflame",
+  "dex": "0663_talonflame",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0700_sylveon/sylveon_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0700_sylveon/sylveon_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0700_sylveon/sylveon_shiny_natal_s.png",
+  "id": "sylveon",
+  "concept": "Guirlanda Viva",
+  "base": "sylveon",
+  "dex": "0700_sylveon",
+  "forms": [],
+  "n_vars": 3,
+  "head_bone": "head_angle",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0704_goomy/goomy_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0704_goomy/goomy_goomy_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0704_goomy/goomy_shiny_goomy_natal_s.png",
+  "id": "goomy",
+  "concept": "Gelatina de Natal",
+  "base": "goomy",
+  "dex": "0704_goomy",
+  "forms": [
+   {
+    "aspects": [
+     "region-bias-hisui"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0704_goomy/goomy_hisui_bias_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0704_goomy/goomy_goomy_hisui_bias_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0704_goomy/goomy_shiny_goomy_hisui_bias_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0705_sliggoo/sliggoo_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0705_sliggoo/sliggoo_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0705_sliggoo/sliggoo_shiny_natal_s.png",
+  "id": "sliggoo",
+  "concept": "Calda de Caramelo",
+  "base": "sliggoo",
+  "dex": "0705_sliggoo",
+  "forms": [
+   {
+    "aspects": [
+     "hisuian"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0705_sliggoo/sliggoo_hisuian_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0705_sliggoo/sliggoo_hisuian_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0705_sliggoo/sliggoo_hisuian_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0706_goodra/goodra_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0706_goodra/goodra_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0706_goodra/goodra_shiny_natal_s.png",
+  "id": "goodra",
+  "concept": "Gemada",
+  "base": "goodra",
+  "dex": "0706_goodra",
+  "forms": [
+   {
+    "aspects": [
+     "hisuian"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0706_goodra/goodra_hisuian_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0706_goodra/goodra_hisuian_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0706_goodra/goodra_hisuian_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 6,
+  "head_bone": "head_ai",
+  "body_bone": "torso"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0778_mimikyu/mimikyu_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0778_mimikyu/mimikyu_mimikyu_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0778_mimikyu/mimikyu_shiny_mimikyu_natal_s.png",
+  "id": "mimikyu",
+  "concept": "Caixa de Presente",
+  "base": "mimikyu",
+  "dex": "0778_mimikyu",
+  "forms": [
+   {
+    "aspects": [
+     "busted-form"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0778_mimikyu/mimikyu_busted_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0778_mimikyu/mimikyu_mimikyu_busted_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0778_mimikyu/mimikyu_shiny_mimikyu_busted_natal_s.png"
+   }
+  ],
+  "n_vars": 4,
+  "head_bone": "head",
+  "body_bone": "torso_bottom"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0854_sinistea/sinistea_phony_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0854_sinistea/sinistea_sinistea_phony_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0854_sinistea/sinistea_shiny_sinistea_phony_natal_s.png",
+  "id": "sinistea",
+  "concept": "Chá de Inverno",
+  "base": "sinistea",
+  "dex": "0854_sinistea",
+  "forms": [
+   {
+    "aspects": [
+     "antique"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0854_sinistea/sinistea_antique_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0854_sinistea/sinistea_sinistea_antique_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0854_sinistea/sinistea_shiny_sinistea_antique_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "body",
+  "body_bone": "body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0855_polteageist/polteageist_phony_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0855_polteageist/polteageist_polteageist_phony_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0855_polteageist/polteageist_shiny_polteageist_phony_natal_s.png",
+  "id": "polteageist",
+  "concept": "Chocolate Quente",
+  "base": "polteageist",
+  "dex": "0855_polteageist",
+  "forms": [
+   {
+    "aspects": [
+     "antique"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0855_polteageist/polteageist_antique_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0855_polteageist/polteageist_polteageist_antique_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0855_polteageist/polteageist_shiny_polteageist_antique_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head_ai",
+  "body_bone": "teapot"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0901_ursaluna/ursaluna_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0901_ursaluna/ursaluna_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0901_ursaluna/ursaluna_shiny_natal_s.png",
+  "id": "ursaluna",
+  "concept": "Urso Polar",
+  "base": "ursaluna",
+  "dex": "0901_ursaluna",
+  "forms": [
+   {
+    "aspects": [
+     "bloodmoon"
+    ],
+    "model": "assets/cobblemon/bedrock/pokemon/models/0901_ursaluna/bloodmoonursaluna_natal.geo.json",
+    "tex": "assets/cobblemon/textures/pokemon/0901_ursaluna/ursaluna_bloodmoon_natal.png",
+    "shiny": "assets/cobblemon/textures/pokemon/0901_ursaluna/ursaluna_bloodmoon_shiny_natal_s.png"
+   }
+  ],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "upper_body"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0957_tinkatink/tinkatink_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0957_tinkatink/tinkatink_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0957_tinkatink/tinkatink_shiny_natal_s.png",
+  "id": "tinkatink",
+  "concept": "Aprendiz de Brinquedos",
+  "base": "tinkatink",
+  "dex": "0957_tinkatink",
+  "forms": [],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "rattle"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0958_tinkatuff/tinkatuff_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0958_tinkatuff/tinkatuff_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0958_tinkatuff/tinkatuff_shiny_natal_s.png",
+  "id": "tinkatuff",
+  "concept": "Pintora de Brinquedos",
+  "base": "tinkatuff",
+  "dex": "0958_tinkatuff",
+  "forms": [],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "chest"
+ },
+ {
+  "aspects": [],
+  "model": "assets/cobblemon/bedrock/pokemon/models/0959_tinkaton/tinkaton_natal.geo.json",
+  "tex": "assets/cobblemon/textures/pokemon/0959_tinkaton/tinkaton_natal.png",
+  "shiny": "assets/cobblemon/textures/pokemon/0959_tinkaton/tinkaton_shiny_natal_s.png",
+  "id": "tinkaton",
+  "concept": "Guardião da Oficina",
+  "base": "tinkaton",
+  "dex": "0959_tinkaton",
+  "forms": [],
+  "n_vars": 5,
+  "head_bone": "head",
+  "body_bone": "hammer_head"
+ }
+]

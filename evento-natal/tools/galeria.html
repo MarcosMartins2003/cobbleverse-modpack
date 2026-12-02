@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Galeria natal</title>
+<style>body{margin:0;background:#16202b;color:#fff;font:13px sans-serif}
+#grid{display:grid;grid-template-columns:repeat(7,220px);gap:6px;padding:6px}
+.cell{position:relative;background:#2a3a4d}.cell span{position:absolute;left:4px;top:4px;background:#000a;padding:2px 5px;border-radius:4px;font-size:12px}
+canvas{display:block}</style></head><body><div id="grid"></div>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const P = new URLSearchParams(location.search);
+const SHINY = P.get('shiny') === '1';
+const SZ = +(P.get('s') || 220), SH = Math.round(SZ * 240 / 220);
+document.getElementById('grid').style.gridTemplateColumns = `repeat(${Math.floor(1560 / (SZ + 6))}, ${SZ}px)`;
+const FROM = +(P.get('from') || 0), N = +(P.get('n') || 99);
+const deg = d => d * Math.PI / 180;
+let raw = await (await fetch('../manifest.json')).json();
+if (P.get('ids')) { const ids = P.get('ids').split(','); raw = raw.filter(s => ids.includes(s.id)); }
+const ONLYF = P.get('formas') === '1';
+const all = [];
+for (const s of raw) {
+  if (!ONLYF && P.get('par') === '1') { all.push({id: s.id, concept: s.concept, model: s.model, tex: s.tex, shiny: s.tex}); all.push({id: s.id + ' ✦', concept: 'shiny', model: s.model, tex: s.shiny, shiny: s.shiny}); }
+  else if (!ONLYF) all.push({id: s.id, concept: s.concept, model: s.model, tex: s.tex, shiny: s.shiny});
+  if (ONLYF) for (const f of s.forms.filter(f => !/cosmetic_item|region-bias/.test(f.aspects.join(',')) || /hisui/.test(f.aspects.join(',')))) { all.push({id: s.id + ' [' + f.aspects.join(',') + ']', concept: s.concept, model: f.model, tex: f.tex, shiny: f.tex}); if (P.get('par') === '1') all.push({id: s.id + ' [' + f.aspects.join(',') + '] ✦', concept: 'shiny', model: f.model, tex: f.shiny, shiny: f.shiny}); }
+}
+const man = all.slice(FROM, FROM + N);
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+R.setSize(SZ, SH);
+function build(g, mat, TW, TH) {
+  function boxUV(geom, u, v, w, h, d) {
+    const Rr = {px: [u, v + d, d, h], nx: [u + d + w, v + d, d, h], py: [u + d, v, w, d], ny: [u + d + w, v, w, d],
+      pz: [u + 2 * d + w, v + d, w, h], nz: [u + d, v + d, w, h]};
+    const uv = geom.attributes.uv;
+    ['px', 'nx', 'py', 'ny', 'pz', 'nz'].forEach((k, i) => {
+      const [x, y, fw, fh] = Rr[k];
+      const x0 = x / TW, x1 = (x + fw) / TW, y0 = 1 - y / TH, y1 = 1 - (y + fh) / TH;
+      let c = [[x0, y0], [x1, y0], [x0, y1], [x1, y1]];
+      if (k === 'ny') c = [[x0, y1], [x1, y1], [x0, y0], [x1, y0]];
+      c.forEach((p, j) => uv.setXY(i * 4 + j, p[0], p[1]));
+    });
+  }
+  const root = new THREE.Group(); const groups = {};
+  for (const b of g.bones) {
+    const grp = new THREE.Group(); const pv = b.pivot || [0, 0, 0];
+    grp.userData.pivot = pv; groups[b.name] = grp;
+    const r = b.rotation || [0, 0, 0];
+    grp.rotation.set(deg(-r[0]), deg(r[1]), deg(-r[2]), 'ZYX');
+    for (const c of b.cubes || []) {
+      const [sx, sy, sz] = c.size, inf = c.inflate || 0;
+      const geom = new THREE.BoxGeometry(Math.max(Math.abs(sx) + 2 * inf, 0.001), Math.max(Math.abs(sy) + 2 * inf, 0.001), Math.max(Math.abs(sz) + 2 * inf, 0.001));
+      if (Array.isArray(c.uv)) boxUV(geom, c.uv[0], c.uv[1], Math.abs(Math.round(sx)), Math.abs(Math.round(sy)), Math.abs(Math.round(sz)));
+      const m = new THREE.Mesh(geom, mat);
+      const ctr = [c.origin[0] + sx / 2, c.origin[1] + sy / 2, c.origin[2] + sz / 2];
+      if (c.rotation) {
+        const cp = c.pivot || ctr; const cg = new THREE.Group();
+        cg.position.set(cp[0] - pv[0], cp[1] - pv[1], cp[2] - pv[2]);
+        cg.rotation.set(deg(-c.rotation[0]), deg(c.rotation[1]), deg(-c.rotation[2]), 'ZYX');
+        m.position.set(ctr[0] - cp[0], ctr[1] - cp[1], ctr[2] - cp[2]); cg.add(m); grp.add(cg);
+      } else { m.position.set(ctr[0] - pv[0], ctr[1] - pv[1], ctr[2] - pv[2]); grp.add(m); }
+    }
+  }
+  for (const b of g.bones) {
+    const grp = groups[b.name]; const pv = grp.userData.pivot;
+    const par = b.parent && groups[b.parent]; const ppv = par ? par.userData.pivot : [0, 0, 0];
+    grp.position.set(pv[0] - ppv[0], pv[1] - ppv[1], pv[2] - ppv[2]);
+    (par || root).add(grp);
+  }
+  for (const [n, grp] of Object.entries(groups))
+    if (/emote|mouth_open|tongue|acting|cheek_active|eyelid|eyeshine_.*2|_blink|sleep/.test(n)) grp.visible = false;
+  return root;
+}
+for (const s of man) {
+  const cell = document.createElement('div'); cell.className = 'cell';
+  const span = document.createElement('span'); span.textContent = `${s.id} — ${s.concept}`; cell.appendChild(span);
+  document.getElementById('grid').appendChild(cell);
+  const cv = document.createElement('canvas'); cv.width = SZ; cv.height = SH; cell.appendChild(cv);
+  try {
+    const geo = await (await fetch('../Natal-Skins/' + s.model)).json();
+    const g = geo['minecraft:geometry'][0];
+    const tex = await new THREE.TextureLoader().loadAsync('../Natal-Skins/' + (SHINY ? s.shiny : s.tex));
+    tex.magFilter = tex.minFilter = THREE.NearestFilter; tex.colorSpace = THREE.SRGBColorSpace;
+    const mat = new THREE.MeshLambertMaterial({map: tex, transparent: true, alphaTest: 0.1, side: THREE.DoubleSide});
+    const scene = new THREE.Scene(); scene.background = new THREE.Color(0x2a3a4d);
+    scene.add(new THREE.AmbientLight(0xffffff, 1.7));
+    const dl = new THREE.DirectionalLight(0xffffff, 1.5); dl.position.set(-0.4, 1, -0.8); scene.add(dl);
+    const root = build(g, mat, g.description.texture_width, g.description.texture_height); scene.add(root);
+    root.updateMatrixWorld(true);
+    const box = new THREE.Box3().setFromObject(root); const ctr = box.getCenter(new THREE.Vector3());
+    const size = box.getSize(new THREE.Vector3()).length();
+    const cam = new THREE.PerspectiveCamera(30, SZ / SH, 0.1, 2000);
+    const dir = new THREE.Vector3(-0.6, 0.3, -1).normalize().multiplyScalar(size * 1.75);
+    cam.position.copy(ctr).add(dir); cam.lookAt(ctr);
+    R.render(scene, cam); cv.getContext('2d').drawImage(R.domElement, 0, 0);
+  } catch (e) { span.textContent += ' ERRO ' + e; }
+}
+document.title = 'pronto';
+</script></body></html>

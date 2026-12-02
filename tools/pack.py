@@ -33,7 +33,7 @@ API = "https://api.modrinth.com/v2"
 # Pastas/arquivos da raiz que NÃO fazem parte do modpack
 IGNORE_TOP = {".git", ".cache", ".github", "tools", "dist", "README.md", "pack.toml",
               "index.toml", ".gitignore", ".gitattributes", "client-only.txt",
-              "bigfiles", "a", "site"}
+              "bigfiles", "a", "site", "evento-natal", ".playwright-mcp", "ChristmasPokemon.zip"}
 CLIENT_ONLY_LIST = ROOT / "client-only.txt"
 # pastas que nunca vão para o servidor
 SERVER_SKIP = {"resourcepacks", "shaderpacks", "licenses"}

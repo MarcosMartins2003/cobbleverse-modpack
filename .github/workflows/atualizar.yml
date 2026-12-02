@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir _site
           # "/" = só na raiz (shaders têm README.md próprios que o pack precisa)
-          rsync -a --exclude /.git --exclude /.github --exclude /tools --exclude /dist --exclude /README.md ./ _site/
+          rsync -a --exclude /.git --exclude /.github --exclude /tools --exclude /dist --exclude /README.md --exclude /evento-natal --exclude /.playwright-mcp ./ _site/
           touch _site/.nojekyll
           # instância pronta: Prism/Freesm -> Adicionar instância -> Importar -> colar o link
           python3 tools/pack.py export-prism _site/Cobbleverse-Prism.zip
@@ -97,6 +97,11 @@ jobs:
           grep -nE 'ERROR|Exception|Incompatible|requires|Mixin apply failed|Crash' log.txt | grep -v 'Ignoring' | head -60 || true
           echo "===== FINAL DO LOG ====="
           tail -30 log.txt
+          # Evento de Natal: qualquer erro de função/advancement/spawn do evento reprova o envio
+          if grep -nE "xmas[:/]|natal" log.txt | grep -iE "error|fail|couldn|unknown|invalid|exception"; then
+            echo "::error::Erro nos datapacks do Evento de Natal. Nada foi enviado para a Enxadahost."
+            exit 1
+          fi
           if grep -q 'Done (' log.txt; then
             echo "::notice::Servidor de teste abriu normalmente: $(grep -o 'Done ([^)]*)' log.txt)"
           else

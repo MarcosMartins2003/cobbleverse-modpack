@@ -4,3 +4,10 @@ __pycache__/
 a
 bigfiles/
 .cache/
+.playwright-mcp/
+evento-natal/Natal-Teste/
+evento-natal/*.zip
+ChristmasPokemon.zip
+evento-natal/Natal-Skins/
+evento-natal/revisao/
+evento-natal/*.png

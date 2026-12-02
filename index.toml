@@ -185,6 +185,10 @@ file = "config/cobblenav/server-config.json"
 hash = "d9cdbe4c56f4f2099ba600319c833fe8b20d4eb52e060e5b4978bc2e6bf801f4"
 
 [[files]]
+file = "config/cobbleverse/Natal-RP.zip"
+hash = "9365c51c9c372b0dad1d6d6bd56a575d59a73c1795cbcfedd5be71dd545877c2"
+
+[[files]]
 file = "config/cobbreeding/main.json"
 hash = "f3ba4c911f14793d475927ed3869d44420981f24abbcf80360390e6bfe0aac9e"
 
@@ -955,6 +959,14 @@ hash = "b2e93ad20f27e96af87f589b8a9653c2f8ce7ed661adf412ba002d0ffec6cc32"
 [[files]]
 file = "datapacks/extra/Terralith-DP.zip"
 hash = "d0f5b0f88152d494cb51c6c06f2b5e52617df9860b2f383d00c85338d81ab164"
+
+[[files]]
+file = "datapacks/Natal-Base.zip"
+hash = "b78a2f117b8e9fb44d82893e127bb12d0e857f6d3edb25f551c8e9345a4c74dc"
+
+[[files]]
+file = "datapacks/Natal-Spawns.zip"
+hash = "ebd021e51225e92c5a8bf76f1d1a2c4da100a57e5e853e75acd9d32e7c1badd2"
 
 [[files]]
 file = "datapacks/pokecenterpcs-dp.pw.toml"

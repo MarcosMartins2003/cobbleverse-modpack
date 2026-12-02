@@ -1,0 +1,38 @@
+name: Fim do Evento de Natal (desliga spawns natalinos)
+
+# 31/12 às 03:10 UTC (00:10 de Brasília): desliga os spawns natalinos e reenvia ao servidor.
+# Também dá para rodar na mão: Actions -> este workflow -> Run workflow.
+on:
+  schedule:
+    - cron: "10 3 31 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  encerrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Desligar spawns natalinos
+        run: |
+          python tools/natal_encerrar.py datapacks/Natal-Spawns.zip
+          python tools/pack.py refresh
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A datapacks index.toml pack.toml
+          git diff --cached --quiet && { echo "Nada a mudar (já encerrado)."; exit 0; }
+          git commit -m "Fim do Evento de Natal: spawns natalinos desligados"
+          git push
+      - name: Enviar ao servidor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # push feito com GITHUB_TOKEN não dispara o outro workflow; dispara manualmente
+        run: gh workflow run atualizar.yml --ref main -f simular=false
