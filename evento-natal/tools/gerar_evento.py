@@ -25,6 +25,7 @@ from PIL import Image
 FATOR_SPAWN = 0.25        # natal = 25% do peso do spawn normal (~1 natal a cada 5 daquela espécie)
 DATA_FORMAT = 48          # datapack 1.21.1
 RP_FORMAT = 34            # resource pack 1.21.1
+CHANCE_PRESENTE = 1       # % de ganhar Presente por batalha vencida
 MODEL_PRESENTE = 7001     # custom_model_data do item Presente
 
 PRESENTE_ITEM = ("minecraft:paper["
@@ -204,17 +205,23 @@ def gerar_base(species, base_species, manifest):
             "scoreboard objectives add xmas_total dummy",
             "scoreboard objectives add xmas_rng dummy",
             "scoreboard objectives add calendario trigger",
+            "scoreboard objectives add xmas_vit minecraft.custom:cobblemon.battles_won",
             "scoreboard objectives add xmas_saiu minecraft.custom:minecraft.leave_game",
             "scoreboard objectives add xmas_esp dummy"]
     objs += [f"scoreboard objectives add xmas_d{d} dummy" for d in range(1, 31)]
     p.fn("load", objs + [
+        f"execute unless score #chance_presente xmas_cfg matches 0.. run scoreboard players set #chance_presente xmas_cfg {CHANCE_PRESENTE}",
         "execute unless score #dia_atual xmas_cfg matches 0.. run scoreboard players set #dia_atual xmas_cfg 0",
         # primeira vez que o servidor carrega o pack: o evento liga sozinho (02/12 = dia 2)
         "execute unless score #ativo xmas_cfg matches 0.. run function xmas:ligar",
         "execute unless score #presentes xmas_cfg matches 0.. run scoreboard players set #presentes xmas_cfg 0",
     ])
 
-    p.fn("tick", ["execute if score #ativo xmas_cfg matches 1 run function xmas:tick_ativo"])
+    p.fn("tick", [
+        "execute if score #ativo xmas_cfg matches 1 run function xmas:tick_ativo",
+        # presentes desligados: zera o contador de vitórias para não acumular
+        "execute unless score #presentes xmas_cfg matches 1 run scoreboard players set @a[scores={xmas_vit=1..}] xmas_vit 0",
+    ])
     p.fn("tick_ativo", [
         "scoreboard players add @a xmas_ult 0",
         "scoreboard players add @a xmas_total 0",
@@ -222,6 +229,7 @@ def gerar_base(species, base_species, manifest):
         "execute as @a[scores={calendario=1..}] run function xmas:calendario/mostrar",
         "execute if score #dia_atual xmas_cfg matches 1..30 as @a if score @s xmas_ult < #dia_atual xmas_cfg run function xmas:calendario/receber",
         # aviso ao entrar (3 s depois, para o chat já estar aberto e o prêmio já entregue)
+        "execute if score #presentes xmas_cfg matches 1 as @a[scores={xmas_vit=1..}] run function xmas:presente/vitoria",
         "execute as @a[scores={xmas_saiu=1..}] run function xmas:entrada/detectou",
         "execute as @a[tag=!xmas_visto] run function xmas:entrada/detectou",
         "scoreboard players remove @a[scores={xmas_esp=1..}] xmas_esp 1",
@@ -250,7 +258,8 @@ def gerar_base(species, base_species, manifest):
                        {"score": {"name": "#dia_atual", "objective": "xmas_cfg"}, "color": "gold"},
                        {"text": " | ativo: ", "color": "white"}, {"score": {"name": "#ativo", "objective": "xmas_cfg"}, "color": "gold"},
                        {"text": " | presentes: ", "color": "white"}, {"score": {"name": "#presentes", "objective": "xmas_cfg"}, "color": "gold"},
-                       ]),
+                       {"text": " | chance por vitória: ", "color": "white"}, {"score": {"name": "#chance_presente", "objective": "xmas_cfg"}, "color": "gold"},
+                       {"text": "%", "color": "gold"}]),
     ])
     p.fn("calendario/proximo_dia", [
         # chamado pelo painel todo dia à meia-noite; depois do dia 30 encerra os presentes sozinho
@@ -349,7 +358,20 @@ def gerar_base(species, base_species, manifest):
                                   {"text": "/30", "color": "white"}]))
     p.fn("calendario/mostrar", mostrar)
 
-    # ---- presentes (só vêm do calendário; abrir = comer o item)
+    # ---- presentes: calendário + chance por batalha vencida; abrir = "comer" o item
+    p.fn("presente/vitoria", [
+        "scoreboard players remove @s xmas_vit 1",
+        "execute store result score @s xmas_rng run random value 1..100",
+        "execute if score @s xmas_rng <= #chance_presente xmas_cfg run function xmas:presente/ganhar",
+        "execute if score @s xmas_vit matches 1.. run function xmas:presente/vitoria",
+    ])
+    p.fn("presente/ganhar", [
+        f"give @s {PRESENTE_ITEM} 1",
+        "title @s actionbar {\"text\":\"Você ganhou um Presente de Natal!\",\"color\":\"red\",\"bold\":true}",
+        "execute at @s run playsound minecraft:entity.experience_orb.pickup master @s ~ ~ ~ 1 1.6",
+        msg("@s", {"text": "Sorte! A batalha te deu um ", "color": "white"}, {"text": "Presente de Natal", "color": "red", "bold": True},
+            {"text": "!", "color": "white"}),
+    ])
     p.add("data/xmas/advancement/abrir_presente.json", {
         "criteria": {"abrir": {"trigger": "minecraft:consume_item", "conditions": {
             "item": {"items": "minecraft:paper", "predicates": {"minecraft:custom_data": "{xmas_presente:1b}"}}}}},
