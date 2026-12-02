@@ -60,8 +60,60 @@ jobs:
           echo "Mods instalados: $(ls mods | wc -l)"
           ls resourcepacks | head
 
+  # 1c) Liga um servidor igual ao da Enxadahost; se não abrir, NADA é enviado
+  testar-servidor:
+    runs-on: ubuntu-latest
+    env:
+      FABRIC_LOADER: "0.20.1"   # mesma versão configurada no painel da Enxadahost
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Montar servidor de teste
+        run: |
+          python tools/pack.py install-server srv
+          cd srv
+          INST=$(curl -s https://meta.fabricmc.net/v2/versions/installer | python3 -c "import sys,json;print([i['version'] for i in json.load(sys.stdin) if i['stable']][0])")
+          curl -sfL -o server.jar "https://meta.fabricmc.net/v2/versions/loader/1.21.1/$FABRIC_LOADER/$INST/server/jar"
+          echo "eula=true" > eula.txt
+          printf 'online-mode=false\nview-distance=4\nsimulation-distance=4\n' > server.properties
+      - name: Ligar servidor (espera o "Done")
+        working-directory: srv
+        run: |
+          (
+            for i in $(seq 1 180); do
+              sleep 5
+              grep -q 'Done (' log.txt 2>/dev/null && { echo "stop"; sleep 30; exit 0; }
+              grep -qE 'Incompatible mods|Crash report|Failed to start|Mod resolution failed' log.txt 2>/dev/null && exit 0
+            done
+          ) | timeout 1000 java -Xms2G -Xmx6G -jar server.jar nogui > log.txt 2>&1 || true
+          echo "===== ERROS / AVISOS IMPORTANTES ====="
+          grep -nE 'ERROR|Exception|Incompatible|requires|Mixin apply failed|Crash' log.txt | grep -v 'Ignoring' | head -60 || true
+          echo "===== FINAL DO LOG ====="
+          tail -30 log.txt
+          if grep -q 'Done (' log.txt; then
+            echo "::notice::Servidor de teste abriu normalmente: $(grep -o 'Done ([^)]*)' log.txt)"
+          else
+            echo "::error::Servidor de teste NÃO abriu. Nada foi enviado para a Enxadahost. Veja o log acima."
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: log-servidor-teste
+          path: |
+            srv/log.txt
+            srv/crash-reports/
+          if-no-files-found: ignore
+
   # 2) Envia os mods/configs para o servidor da Enxadahost via SFTP
   servidor:
+    needs: testar-servidor
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
