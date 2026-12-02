@@ -437,7 +437,8 @@ def cmd_export_prism(out):
         "[General]", "ConfigVersion=1.2", "InstanceType=OneSix",
         f"name={pk['name']}", "iconKey=default",
         "OverrideCommands=true",
-        f'PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {url}',
+        # valor inteiro entre aspas com \" dentro: o leitor INI do Prism come aspas soltas e o espaço
+        f'PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar {url}"',
         "OverrideMemory=true", "MinMemAlloc=2048", "MaxMemAlloc=6144", ""])
     mmc = {"formatVersion": 1, "components": [
         {"uid": "net.minecraft", "version": pk["versions"]["minecraft"], "important": True},
