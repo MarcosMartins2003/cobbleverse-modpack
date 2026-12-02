@@ -227,7 +227,7 @@ def gerar_base(species, base_species, manifest):
         "scoreboard players add @a xmas_total 0",
         "scoreboard players enable @a calendario",
         "execute as @a[scores={calendario=1..}] run function xmas:calendario/mostrar",
-        "execute if score #dia_atual xmas_cfg matches 1..30 as @a if score @s xmas_ult < #dia_atual xmas_cfg run function xmas:calendario/receber",
+        "execute if score #dia_atual xmas_cfg matches 1..30 as @a if score @s xmas_ult < #dia_atual xmas_cfg run function xmas:calendario/receber_se_inicial",
         # aviso ao entrar (3 s depois, para o chat já estar aberto e o prêmio já entregue)
         "execute if score #presentes xmas_cfg matches 1 as @a[scores={xmas_vit=1..}] run function xmas:presente/vitoria",
         "execute as @a[scores={xmas_saiu=1..}] run function xmas:entrada/detectou",
@@ -281,7 +281,7 @@ def gerar_base(species, base_species, manifest):
                {"text": " de 30 (até 30/12).", "color": "white"})]
     for d in range(1, 31):
         hoje = CALENDARIO[d][0]
-        ent.append(f"execute if score #dia_atual xmas_cfg matches {d} run " + tellraw("@s", [
+        ent.append(f"execute if entity @s[advancements={{cobblemon:root=true}}] if score #dia_atual xmas_cfg matches {d} run " + tellraw("@s", [
             "", {"text": "  ✔ Prêmio de hoje: ", "color": "green"}, {"text": hoje, "color": "white"}]))
         if d < 30:
             ent.append(f"execute if score #dia_atual xmas_cfg matches {d} run " + tellraw("@s", [
@@ -289,6 +289,8 @@ def gerar_base(species, base_species, manifest):
         else:
             ent.append(f"execute if score #dia_atual xmas_cfg matches 30 run " + tellraw("@s", [
                 "", {"text": "  ★ Último dia do evento! Hoje também saem os bônus por dias pegos.", "color": "gold"}]))
+    ent.append("execute unless entity @s[advancements={cobblemon:root=true}] run " + tellraw("@s", [
+        "", {"text": "  ⚠ Escolha seu Pokémon inicial para começar a receber os prêmios do calendário!", "color": "red", "bold": True}]))
     ent.append(tellraw("@s", ["", {"text": "  Dias pegos: ", "color": "gray"},
                               {"score": {"name": "@s", "objective": "xmas_total"}, "color": "yellow"},
                               {"text": "/30  •  ", "color": "gray"},
@@ -305,6 +307,9 @@ def gerar_base(species, base_species, manifest):
         "execute if score @s xmas_ult < #dia_atual xmas_cfg run function xmas:calendario/hoje",
     ]
     p.fn("calendario/receber", rec)
+    # só entrega depois de escolher o Pokémon inicial (cobblemon:root = critério pick_starter)
+    p.fn("calendario/receber_se_inicial", [
+        "execute if entity @s[advancements={cobblemon:root=true}] run function xmas:calendario/receber"])
     p.fn("calendario/abertura", [
         f"execute if score #dia_atual xmas_cfg matches {d}.. unless score @s xmas_d{d} matches 1 run function xmas:dias/d{d}"
         for d in (1, 2)] + ["scoreboard players operation @s xmas_ult = #dia_atual xmas_cfg",
@@ -495,6 +500,8 @@ def gerar_rp(skins_dir):
         if f.is_file() and rel.startswith("assets/"):
             p.add(rel, f.read_bytes())
     p.add("CREDITOS.txt", (skins_dir / "CREDITOS.txt").read_bytes())
+    for lang, tr in SPAWN_NOTIFICATION_LANG.items():
+        p.add(f"assets/spawn_notification/lang/{lang}.json", tr)
     buf = io.BytesIO()
     textura_presente().save(buf, "PNG")
     p.add("assets/xmas/textures/item/presente.png", buf.getvalue())
@@ -504,6 +511,63 @@ def gerar_rp(skins_dir):
         "parent": "minecraft:item/generated", "textures": {"layer0": "minecraft:item/paper"},
         "overrides": [{"predicate": {"custom_model_data": MODEL_PRESENTE}, "model": "xmas:item/presente"}]})
     return p
+
+
+_SN_EN = {
+    "spawn_notification.notification.spawned": "The %1$s%2$s spawned%3$s!",
+    "spawn_notification.notification.fished": "The %1$s%2$s was fished up%3$s!",
+    "spawn_notification.notification.snacked": "The %1$s%2$s found a snack%3$s!",
+    "spawn_notification.notification.captured": "The %1$s%2$s was captured%3$s!",
+    "spawn_notification.notification.fainted": "The %1$s%2$s was knocked out%3$s!",
+    "spawn_notification.notification.died": "The %1$s%2$s was slain%3$s!",
+    "spawn_notification.notification.despawned": "The %1$s%2$s despawned%3$s!",
+    "spawn_notification.notification.resurrected": "The %1$s%2$s was resurrected%3$s!",
+    "spawn_notification.notification.hatched": "The %1$s%2$s was hatched%3$s!",
+    "spawn_notification.labels.legendary": "§dLegendary§r",
+    "spawn_notification.labels.mythical": "§bMythical§r",
+    "spawn_notification.labels.ultra_beast": "§cUltra Beast§r",
+    "spawn_notification.labels.paradox": "§aParadox§r",
+    "spawn_notification.alpha": "§eAlpha§r",
+    "spawn_notification.shiny": "§6Shiny§r",
+    "spawn_notification.max_ivs": "§9Max IV§r",
+    "spawn_notification.segments.biome": "in a %1$s biome",
+    "spawn_notification.segments.coordinates": "at %1$s",
+    "spawn_notification.segments.dimension": "in %1$s",
+    "spawn_notification.segments.player": "by %1$s",
+    "spawn_notification.parts.coords": "%1$s, %2$s, %3$s",
+    "spawn_notification.parts.player.unknown": "someone",
+    "dimension.minecraft.overworld": "the Overworld",
+    "dimension.minecraft.the_nether": "the Nether",
+    "dimension.minecraft.the_end": "The End",
+}
+_SN_PT = {
+    "spawn_notification.notification.spawned": "%1$s%2$s apareceu%3$s!",
+    "spawn_notification.notification.fished": "%1$s%2$s foi pescado%3$s!",
+    "spawn_notification.notification.snacked": "%1$s%2$s achou um petisco%3$s!",
+    "spawn_notification.notification.captured": "%1$s%2$s foi capturado%3$s!",
+    "spawn_notification.notification.fainted": "%1$s%2$s foi nocauteado%3$s!",
+    "spawn_notification.notification.died": "%1$s%2$s foi derrotado%3$s!",
+    "spawn_notification.notification.despawned": "%1$s%2$s sumiu%3$s!",
+    "spawn_notification.notification.resurrected": "%1$s%2$s foi ressuscitado%3$s!",
+    "spawn_notification.notification.hatched": "%1$s%2$s nasceu%3$s!",
+    "spawn_notification.labels.legendary": "§dLendário§r",
+    "spawn_notification.labels.mythical": "§bMítico§r",
+    "spawn_notification.labels.ultra_beast": "§cUltracriatura§r",
+    "spawn_notification.labels.paradox": "§aParadoxo§r",
+    "spawn_notification.alpha": "§eAlfa§r",
+    "spawn_notification.shiny": "§6Shiny§r",
+    "spawn_notification.max_ivs": "§9IV Máximo§r",
+    "spawn_notification.segments.biome": "no bioma %1$s",
+    "spawn_notification.segments.coordinates": "em %1$s",
+    "spawn_notification.segments.dimension": "em %1$s",
+    "spawn_notification.segments.player": "por %1$s",
+    "spawn_notification.parts.coords": "%1$s, %2$s, %3$s",
+    "spawn_notification.parts.player.unknown": "alguém",
+    "dimension.minecraft.overworld": "Overworld",
+    "dimension.minecraft.the_nether": "Nether",
+    "dimension.minecraft.the_end": "The End",
+}
+SPAWN_NOTIFICATION_LANG = {"en_us": _SN_EN, "pt_br": _SN_PT}
 
 
 # --------------------------------------------------------------------------- main
