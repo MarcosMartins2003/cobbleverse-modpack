@@ -1,0 +1,14 @@
+name = "Cobblemon GTS"
+filename = "Gts-2.6.1-fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/UTjx5ypK/versions/uAxVSR00/Gts-2.6.1-fabric.jar"
+hash-format = "sha512"
+hash = "d683c6e8354158933851fae5d1350b723027e16f751feccb4f394ceee7abf7fadd66acab1a7bc5d25b1b3c98b70506d84b5aca6ef51023b26f459cb5ccf6d77c"
+
+[update]
+[update.modrinth]
+mod-id = "UTjx5ypK"
+version = "uAxVSR00"
+# extra (adicionado manualmente, mantido ao reimportar o Cobbleverse)

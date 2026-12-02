@@ -389,6 +389,7 @@ def cmd_install_server(dest):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     a = sys.argv[1:]
     if not a:
         sys.exit(__doc__)
