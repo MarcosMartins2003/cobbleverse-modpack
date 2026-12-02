@@ -54,6 +54,10 @@ jobs:
           SFTP_USER: ${{ secrets.SFTP_USER }}
           SFTP_PASS: ${{ secrets.SFTP_PASS }}
         run: |
+          if [ -z "$SFTP_PASS" ]; then
+            echo "::warning::Secret SFTP_PASS não configurado - servidor não foi atualizado."
+            exit 0
+          fi
           cd build
           {
             echo "set sftp:auto-confirm yes"
