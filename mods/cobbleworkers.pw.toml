@@ -1,0 +1,14 @@
+name = "Cobbleworkers"
+filename = "cobbleworkers-fabric-2.0.7+1.8.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/i3XVG2gn/versions/QKvjId4J/cobbleworkers-fabric-2.0.7%2B1.8.3.jar"
+hash-format = "sha512"
+hash = "aa3bd8e3ed637bad50a084dec3338ab55fc6af75c9a30f2facc1bc37c7ad614fc19818ce36e7934b2e3196f2bd9d3534b4230738d65578a4da541898e70bf21e"
+
+[update]
+[update.modrinth]
+mod-id = "i3XVG2gn"
+version = "QKvjId4J"
+# extra (adicionado manualmente, mantido ao reimportar o Cobbleverse)

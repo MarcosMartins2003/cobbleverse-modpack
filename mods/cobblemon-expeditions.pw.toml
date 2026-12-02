@@ -1,0 +1,14 @@
+name = "Cobblemon Expeditions"
+filename = "cobblemon-expeditions-fabric-1.8.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HtRy1shF/versions/OPSmK7uE/cobblemon-expeditions-fabric-1.8.3.jar"
+hash-format = "sha512"
+hash = "02489b8a0ce7a75613d2810faf0c5c444f07aba97f35774d77b3e507862a2b173b6baef91afd3edb9c73ba72d004a86f9bf17ead724980d2ae69606b9e4a12f1"
+
+[update]
+[update.modrinth]
+mod-id = "HtRy1shF"
+version = "OPSmK7uE"
+# extra (adicionado manualmente, mantido ao reimportar o Cobbleverse)

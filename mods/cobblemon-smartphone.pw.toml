@@ -1,0 +1,14 @@
+name = "Cobblemon Smartphone"
+filename = "cobblemon_smartphone-fabric-2.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/7jHePehO/cobblemon_smartphone-fabric-2.5.1.jar"
+hash-format = "sha512"
+hash = "fe129bfb7059f50a59b00bc569502713c085a899687740c994bff84bf6c348cd75e3d29594aa3e16bdbf9873e70452c5a61c823e0fae1304c8f1423afb2da159"
+
+[update]
+[update.modrinth]
+mod-id = "n2f1HbK8"
+version = "7jHePehO"
+# extra (adicionado manualmente, mantido ao reimportar o Cobbleverse)

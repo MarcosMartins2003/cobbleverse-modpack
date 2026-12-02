@@ -1,0 +1,14 @@
+name = "Cobblemon Rustling Spots"
+filename = "rustlingspots-fabric-6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JqMS1LKC/versions/phXTFqWl/rustlingspots-fabric-6.0.jar"
+hash-format = "sha512"
+hash = "ac8517ad3e69d356ec8c4154ca126ee466875ec80ea507f8a1f547cf564f363edf03502b9e01454778400646ae54e2d46542dda9c20a70e42b089f5f86b991a9"
+
+[update]
+[update.modrinth]
+mod-id = "JqMS1LKC"
+version = "phXTFqWl"
+# extra (adicionado manualmente, mantido ao reimportar o Cobbleverse)
