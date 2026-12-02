@@ -33,12 +33,31 @@ jobs:
           mkdir _site
           rsync -a --exclude .git --exclude .github --exclude tools --exclude dist --exclude README.md ./ _site/
           touch _site/.nojekyll
+          # instância pronta: Prism/Freesm -> Adicionar instância -> Importar -> colar o link
+          python3 tools/pack.py export-prism _site/Cobbleverse-Prism.zip
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # 1b) Testa a instalação como um jogador faria (packwiz-installer, lado cliente)
+  testar-cliente:
+    needs: pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Instalar o pack como cliente
+        run: |
+          mkdir cliente && cd cliente
+          curl -sL -o bootstrap.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+          java -jar bootstrap.jar -g -s client "https://marcosmartins2003.github.io/cobbleverse-modpack/pack.toml"
+          echo "Mods instalados: $(ls mods | wc -l)"
+          ls resourcepacks | head
 
   # 2) Envia os mods/configs para o servidor da Enxadahost via SFTP
   servidor:

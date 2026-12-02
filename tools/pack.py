@@ -9,6 +9,7 @@ Uso (rode na raiz do repositório):
   python tools/pack.py refresh            # recalcula index.toml / pack.toml
   python tools/pack.py export-mrpack <saida.mrpack>
   python tools/pack.py export-curseforge <saida.zip>   # perfil p/ CurseForge App
+  python tools/pack.py export-prism <saida.zip>        # instância pronta p/ Prism
   python tools/pack.py install-server <pasta>   # usado pelo GitHub Actions
   python tools/pack.py upload-big         # envia arquivos >90 MB ao Release "assets"
 """
@@ -32,7 +33,7 @@ API = "https://api.modrinth.com/v2"
 # Pastas/arquivos da raiz que NÃO fazem parte do modpack
 IGNORE_TOP = {".git", ".cache", ".github", "tools", "dist", "README.md", "pack.toml",
               "index.toml", ".gitignore", ".gitattributes", "client-only.txt",
-              "bigfiles", "a"}
+              "bigfiles", "a", "site"}
 CLIENT_ONLY_LIST = ROOT / "client-only.txt"
 # pastas que nunca vão para o servidor
 SERVER_SKIP = {"resourcepacks", "shaderpacks", "licenses"}
@@ -408,6 +409,33 @@ def cmd_export_curseforge(out):
     print("Gerado", out)
 
 
+BOOTSTRAP = ("https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/"
+             "v0.0.3/packwiz-installer-bootstrap.jar")
+
+
+def cmd_export_prism(out):
+    """Instância pronta para Prism/Freesm/forks: importa pelo link e atualiza sozinha."""
+    pk = load_pack()
+    url = CONFIG["pages_url"].rstrip("/") + "/pack.toml"
+    cfg = "\n".join([
+        "[General]", "ConfigVersion=1.2", "InstanceType=OneSix",
+        f"name={pk['name']}", "iconKey=default",
+        "OverrideCommands=true",
+        f'PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {url}',
+        "OverrideMemory=true", "MinMemAlloc=2048", "MaxMemAlloc=6144", ""])
+    mmc = {"formatVersion": 1, "components": [
+        {"uid": "net.minecraft", "version": pk["versions"]["minecraft"], "important": True},
+        {"uid": "net.fabricmc.intermediary", "version": pk["versions"]["minecraft"],
+         "dependencyOnly": True},
+        {"uid": "net.fabricmc.fabric-loader", "version": pk["versions"]["fabric"]}]}
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("instance.cfg", cfg)
+        z.writestr("mmc-pack.json", json.dumps(mmc, indent=2))
+        z.writestr(".minecraft/packwiz-installer-bootstrap.jar", download(BOOTSTRAP))
+    print("Gerado", out)
+
+
 def cmd_install_server(dest):
     dest = Path(dest)
     client_only = client_only_files()
@@ -440,7 +468,8 @@ def main():
      "export-mrpack": lambda: cmd_export(args[0]),
      "install-server": lambda: cmd_install_server(args[0]),
      "upload-big": cmd_upload_big,
-     "export-curseforge": lambda: cmd_export_curseforge(args[0])}.get(cmd, lambda: sys.exit(__doc__))()
+     "export-curseforge": lambda: cmd_export_curseforge(args[0]),
+     "export-prism": lambda: cmd_export_prism(args[0])}.get(cmd, lambda: sys.exit(__doc__))()
 
 
 if __name__ == "__main__":
