@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      simular:
+        description: "Só simular o envio ao servidor (mostra o que seria enviado/apagado)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -53,6 +58,7 @@ jobs:
           SFTP_PORT: ${{ secrets.SFTP_PORT }}
           SFTP_USER: ${{ secrets.SFTP_USER }}
           SFTP_PASS: ${{ secrets.SFTP_PASS }}
+          SIMULAR: ${{ inputs.simular && '--dry-run' || '' }}
         run: |
           if [ -z "$SFTP_PASS" ]; then
             echo "::warning::Secret SFTP_PASS não configurado - servidor não foi atualizado."
@@ -64,12 +70,12 @@ jobs:
             echo "set net:max-retries 3"
             echo "open -u \"$SFTP_USER\",\"$SFTP_PASS\" -p $SFTP_PORT sftp://$SFTP_HOST"
             # mods: espelho exato (mod removido do repo some do servidor)
-            echo "mirror -R --delete --parallel=4 --verbose mods mods"
+            echo "mirror -R $SIMULAR --ignore-time --delete --parallel=4 --verbose mods mods"
             # demais pastas: só envia/atualiza, nunca apaga nada do servidor
             for d in */; do
               d="${d%/}"
               [ "$d" = "mods" ] && continue
-              echo "mirror -R --parallel=4 --verbose \"$d\" \"$d\""
+              echo "mirror -R $SIMULAR --ignore-time --parallel=4 --verbose \"$d\" \"$d\""
             done
             echo "bye"
           } > ../lftp.cmd
