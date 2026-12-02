@@ -203,7 +203,9 @@ def gerar_base(species, base_species, manifest):
             "scoreboard objectives add xmas_ult dummy",
             "scoreboard objectives add xmas_total dummy",
             "scoreboard objectives add xmas_rng dummy",
-            "scoreboard objectives add calendario trigger"]
+            "scoreboard objectives add calendario trigger",
+            "scoreboard objectives add xmas_saiu minecraft.custom:minecraft.leave_game",
+            "scoreboard objectives add xmas_esp dummy"]
     objs += [f"scoreboard objectives add xmas_d{d} dummy" for d in range(1, 31)]
     p.fn("load", objs + [
         "execute unless score #dia_atual xmas_cfg matches 0.. run scoreboard players set #dia_atual xmas_cfg 0",
@@ -219,6 +221,11 @@ def gerar_base(species, base_species, manifest):
         "scoreboard players enable @a calendario",
         "execute as @a[scores={calendario=1..}] run function xmas:calendario/mostrar",
         "execute if score #dia_atual xmas_cfg matches 1..30 as @a if score @s xmas_ult < #dia_atual xmas_cfg run function xmas:calendario/receber",
+        # aviso ao entrar (3 s depois, para o chat já estar aberto e o prêmio já entregue)
+        "execute as @a[scores={xmas_saiu=1..}] run function xmas:entrada/detectou",
+        "execute as @a[tag=!xmas_visto] run function xmas:entrada/detectou",
+        "scoreboard players remove @a[scores={xmas_esp=1..}] xmas_esp 1",
+        "execute as @a[scores={xmas_esp=1}] run function xmas:entrada/mensagem",
     ])
 
     # ---- administração
@@ -257,6 +264,29 @@ def gerar_base(species, base_species, manifest):
             {"text": "! Quem estiver online já recebeu. ", "color": "white"},
             {"text": "/trigger calendario", "color": "yellow"}),
     ])
+    p.fn("entrada/detectou", ["scoreboard players set @s xmas_saiu 0", "tag @s add xmas_visto",
+                              "scoreboard players set @s xmas_esp 60"])
+    ent = [tellraw("@s", {"text": " "}),
+           msg("@s", {"text": "O Evento de Natal está acontecendo! ", "color": "gold", "bold": True},
+               {"text": "Dia ", "color": "white"}, {"score": {"name": "#dia_atual", "objective": "xmas_cfg"}, "color": "yellow"},
+               {"text": " de 30 (até 30/12).", "color": "white"})]
+    for d in range(1, 31):
+        hoje = CALENDARIO[d][0]
+        ent.append(f"execute if score #dia_atual xmas_cfg matches {d} run " + tellraw("@s", [
+            "", {"text": "  ✔ Prêmio de hoje: ", "color": "green"}, {"text": hoje, "color": "white"}]))
+        if d < 30:
+            ent.append(f"execute if score #dia_atual xmas_cfg matches {d} run " + tellraw("@s", [
+                "", {"text": "  ➜ Entre amanhã e ganhe: ", "color": "gold"}, {"text": CALENDARIO[d + 1][0], "color": "yellow"}]))
+        else:
+            ent.append(f"execute if score #dia_atual xmas_cfg matches 30 run " + tellraw("@s", [
+                "", {"text": "  ★ Último dia do evento! Hoje também saem os bônus por dias pegos.", "color": "gold"}]))
+    ent.append(tellraw("@s", ["", {"text": "  Dias pegos: ", "color": "gray"},
+                              {"score": {"name": "@s", "objective": "xmas_total"}, "color": "yellow"},
+                              {"text": "/30  •  ", "color": "gray"},
+                              {"text": "[ver calendário]", "color": "aqua", "underlined": True,
+                               "clickEvent": {"action": "run_command", "value": "/trigger calendario"},
+                               "hoverEvent": {"action": "show_text", "contents": "Clique para ver todos os prêmios"}}]))
+    p.fn("entrada/mensagem", ent)
     p.fn("dar_presente", [f"give @s {PRESENTE_ITEM} 1"])
 
     # ---- calendário: receber
