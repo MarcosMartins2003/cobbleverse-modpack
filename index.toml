@@ -2149,6 +2149,11 @@ hash = "a70ea1696a4e2e4847d8d8fc9fb606bf9a6c089be778d32bbef3943740117eb1"
 metafile = true
 
 [[files]]
+file = "mods/skin-restorer.pw.toml"
+hash = "dd20b24ea3bd17fc76b79fdb1944fd626a725436b4015da9feee8a6907e17b65"
+metafile = true
+
+[[files]]
 file = "mods/sodium-fabric-0-8-13-mc1-21-1.pw.toml"
 hash = "e28656ac5c20f8a7b972d130d72e083be0aa41922c3c0ae66f66ad12a03d9302"
 metafile = true
