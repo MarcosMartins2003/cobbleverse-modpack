@@ -1014,8 +1014,26 @@ def build_species(src, out, sid, cid, made_anim):
         mdl = Model(geo)
         anc = mdl.anchors()
         acc = []
-        for k in head_acc:
-            acc += HEAD_ACC[k](anc["head"])
+        lh = mdl.bones.get("locator_head", {})
+        deitada = (lh.get("rotation") or [0, 0, 0])[0] <= -60
+        if deitada:
+            # cabeça modelada "deitada" (ex.: Charizard): o focinho aponta para +Y do modelo e o
+            # topo do crânio é +Z. Monta o acessório num quadro "em pé" e gira de volta 90° em X.
+            bn, lo, hi = anc["head"]
+            up = (bn, [lo[0], lo[2], -hi[1]], [hi[0], hi[2], -lo[1]])
+            for k in head_acc:
+                for b in HEAD_ACC[k](up):
+                    for c in b["cubes"]:
+                        o, sz = c["origin"], c["size"]
+                        c["origin"] = [o[0], round(-(o[2] + sz[2]), 3), o[1]]
+                        c["size"] = [sz[0], sz[2], sz[1]]
+                    pv = b["pivot"]
+                    b["pivot"] = [pv[0], round(-pv[2], 3), pv[1]]
+                    b.pop("rotation", None)
+                    acc.append(b)
+        else:
+            for k in head_acc:
+                acc += HEAD_ACC[k](anc["head"])
         for k in body_acc:
             acc += BODY_ACC[k](anc["body"])
         g = mdl.g
