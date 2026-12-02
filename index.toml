@@ -1705,11 +1705,6 @@ hash = "3032eb595b0647637533df119c16e922d0747984aebae142f7773ad188a149b2"
 metafile = true
 
 [[files]]
-file = "mods/cobbledgacha-v-3-cobblemon-1-7-fabric-neoforge-1-21-1.pw.toml"
-hash = "f6d2a9406102cde673da57fd252126236241e9b34224027cce511bdd69448b5e"
-metafile = true
-
-[[files]]
 file = "mods/cobbledollars-fabric-2-0-0-beta-5-1-1-21-1.pw.toml"
 hash = "001606a10d14c4eedb636a089a2958dac1368d76333a24a664bf86a91216b22e"
 metafile = true
