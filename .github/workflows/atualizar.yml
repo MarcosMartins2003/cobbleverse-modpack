@@ -1,0 +1,91 @@
+name: Atualizar modpack (launchers + servidor)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: atualizar
+  cancel-in-progress: false
+
+jobs:
+  # 1) Publica o pack no GitHub Pages -> Prism/MultiMC atualizam sozinhos ao abrir o jogo
+  pages:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar site
+        run: |
+          mkdir _site
+          rsync -a --exclude .git --exclude .github --exclude tools --exclude dist --exclude README.md ./ _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  # 2) Envia os mods/configs para o servidor da Enxadahost via SFTP
+  servidor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar arquivos do lado servidor
+        run: python tools/pack.py install-server build
+      - name: Instalar lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - name: Sincronizar via SFTP
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_PORT: ${{ secrets.SFTP_PORT }}
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          SFTP_PASS: ${{ secrets.SFTP_PASS }}
+        run: |
+          cd build
+          {
+            echo "set sftp:auto-confirm yes"
+            echo "set net:max-retries 3"
+            echo "open -u \"$SFTP_USER\",\"$SFTP_PASS\" -p $SFTP_PORT sftp://$SFTP_HOST"
+            # mods: espelho exato (mod removido do repo some do servidor)
+            echo "mirror -R --delete --parallel=4 --verbose mods mods"
+            # demais pastas: só envia/atualiza, nunca apaga nada do servidor
+            for d in */; do
+              d="${d%/}"
+              [ "$d" = "mods" ] && continue
+              echo "mirror -R --parallel=4 --verbose \"$d\" \"$d\""
+            done
+            echo "bye"
+          } > ../lftp.cmd
+          lftp -f ../lftp.cmd
+      - name: Lembrete
+        run: echo "::notice::Mods enviados. Reinicie o servidor no painel da Enxadahost para aplicar."
+
+  # 3) Gera o .mrpack para quem usa Modrinth App (Releases do GitHub)
+  mrpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/pack.py export-mrpack dist/Cobbleverse-Servidor.mrpack
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-$(date -u +%Y%m%d-%H%M)-${GITHUB_SHA::7}"
+          gh release create "$TAG" dist/Cobbleverse-Servidor.mrpack \
+            --title "Modpack $TAG" --notes "${{ github.event.head_commit.message }}" --latest

@@ -1,0 +1,13 @@
+name = "E19 Cobblemon Minimap Icons"
+filename = "E19 Cobblemon Minimap Icons.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Va3BanZa/versions/2roCnwi6/E19%20Master%20Klefki%20Version.zip"
+hash-format = "sha512"
+hash = "4d06ed0fc0ae1d408b9cf8fd95855e5d3b7dff8e04a0eaf2659cc86f6bca6c46d588a9780ba62d09fde8387663e9cfe391999c6d53e474f7e99d22e8a7496402"
+
+[update]
+[update.modrinth]
+mod-id = "Va3BanZa"
+version = "2roCnwi6"

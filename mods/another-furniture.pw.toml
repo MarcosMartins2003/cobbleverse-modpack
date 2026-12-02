@@ -1,0 +1,14 @@
+name = "Another Furniture"
+filename = "another_furniture-fabric-4.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ulloLmqG/versions/8xUs6Teu/another_furniture-fabric-4.0.2.jar"
+hash-format = "sha512"
+hash = "726ec6dd8c35e59b9bfcefae83c7d52c6b26b15085fe82dc80ed563ae79bacf272e6c763f95c23a2e8deb22d4e44cd551d6eeded7809c116f2269a0cd6d6e1e4"
+
+[update]
+[update.modrinth]
+mod-id = "ulloLmqG"
+version = "8xUs6Teu"
+# extra (adicionado manualmente, mantido ao reimportar o Cobbleverse)

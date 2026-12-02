@@ -1,0 +1,13 @@
+name = "Cobbleverse Server"
+author = ""
+version = "1.8.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "cff166c9bbc9a40742c52f2e80ea43fa6b462c47962e81a627b3bc6c9aa4ed3f"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "1.21.1"

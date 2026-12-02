@@ -1,0 +1,13 @@
+name = "LumyREI-1.1.4"
+filename = "LumyREI-1.1.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FVADf9wU/versions/XOrbQtEb/LumyREI-1.1.4.jar"
+hash-format = "sha512"
+hash = "8d2763cc0e6218ffff1ab49aabbe87a123fd2b69d0ae435c75e2ada98c7cd618dfb0d74a7ac168561bdb0c66198acf35ba051d0b295fd8fbd22b93fd935710bb"
+
+[update]
+[update.modrinth]
+mod-id = "FVADf9wU"
+version = "XOrbQtEb"

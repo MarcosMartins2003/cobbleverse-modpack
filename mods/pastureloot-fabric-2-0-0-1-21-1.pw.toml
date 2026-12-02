@@ -1,0 +1,13 @@
+name = "PastureLoot-fabric-2.0.0+1.21.1"
+filename = "PastureLoot-fabric-2.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XP2jcAo0/versions/x663ZkHQ/PastureLoot-fabric-2.0.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "a8d5501b162ed9e3109b6b823a98cf9a74c4c1242c769e5b181a41d113a8b05ffca8eca907bf3fb7e95beda18e965bee7e460a326e6a8bd2d3f6ee6cf61686f9"
+
+[update]
+[update.modrinth]
+mod-id = "XP2jcAo0"
+version = "x663ZkHQ"
